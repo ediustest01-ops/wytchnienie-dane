@@ -1,6 +1,84 @@
 {
- "aktualizacja": "2026-11-29T02:10:17.490437+00:00",
+ "aktualizacja": "2026-11-29T10:31:06.766945+00:00",
  "wiesci": [
+  {
+   "id": "42a50e23f039",
+   "tytul": "Kino Tęcza otwiera się 28–29 listopada 2026 roku. Wstęp na wydarzenia otwarcia jest bezpłatny",
+   "lead": "Centrum Kultury Filmowej im. Andrzeja Wajdy przygotowało trzydniowy program otwarcia Kina Tęcza. Pierwsze dwa dni obejmują bezpłatne pokazy, rozmowy, wystawy i wydarzenia dla dzieci. W sobotę widzowie zobaczą m.in. „Dobrego chłopca” Jana Komasy i „Orlando” Sally Potter, a pokaz otworzyła aktorka Tilda Swinton. W niedzielę zaplanowano „Dramę” Kristoffera Borgliego, „Violettę Villas” Karoliny Bielawskiej i „Wakacje pana Hulot”. W poniedziałek, 30 listopada, odbędzie się program poświęcony Andrzejowi Wajdzie. Liczba miejsc jest ograniczona.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio dla Ciebie",
+   "url": "https://www.rdc.pl/aktualnosci/kultura/tecza-powraca-na-zoliborz-niezwykla-historia-kina-wyczarowanego-z-kotlowni_fskbXw4f4KolL6U93MXZ",
+   "data": "2026-11-29T10:58:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "6d342a5bbec0",
+   "tytul": "Archeolodzy w Egipcie odkryli monumentalny kompleks. Badają, czy to grobowiec Aleksandra Wielkiego",
+   "lead": "Archeolodzy w Aleksandrii odkryli rozległy kompleks grobowy w królewskiej dzielnicy Brucheion. Zespół kierowany przez dr. Aymana Ashmawiego bierze pod uwagę, że mógł to być grób Aleksandra Wielkiego. Znalezisko tworzą potężne kamienne struktury otoczone murami oraz tunel biegnący w kierunku północnym. Badacze powołują się na relacje Strabona i Zenobiusza, według których w Aleksandrii znajdował się królewski cmentarz. Aleksander zmarł w Babilonie w 323 roku p.n.e., mając 32 lata, a dokładne miejsce jego pochówku pozostaje nieznane.",
+   "kategoria": "sci",
+   "kraj": "EG",
+   "zrodlo": "RMF24",
+   "url": "https://www.rmf24.pl/fakty/nauka/news-czy-to-tam-spoczywa-aleksander-wielki-archeolodzy-w-egipcie-,nIdn,1027973",
+   "data": "2026-11-29T07:04:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "025efe917b92",
+   "tytul": "Pierwsza na świecie pacjentka od roku żyje z przeszczepioną nerką świni",
+   "lead": "58-letnia Amerykanka Molly Falco od roku żyje z nerką pochodzącą od genetycznie zmodyfikowanej świni i nie wymaga dializ. Dotąd żaden pacjent nie przeżył z takim narządem tak długo. Wcześniej rekord należał do Toma Andrew, którego przeszczep przestał działać po 271 dniach. Pani Falco, operowana w listopadzie 2025 roku, wcześniej musiała korzystać z dializ w domu i była osłabiona. Lekarze z Bostonu uznali ten wynik za kolejny krok w rozwoju ksenoprzeszczepów. Od 2027 roku w USA ma ruszyć badanie kliniczne obejmujące 33 kolejne przeszczepy nerek świń w 10 ośrodkach.",
+   "kategoria": "med",
+   "kraj": "US",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116152%2Cusa-pierwsza-na-swiecie-pacjentka-ktora-od-roku-zyje-z-nerka-swini.html",
+   "data": "2026-11-29T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": true,
+   "rozszerzony": true
+  },
+  {
+   "id": "1d80199747d0",
+   "tytul": "W Mertoli w Portugalii odkryto nekropolię, która potwierdza ważną rolę miasta w epoce żelaza",
+   "lead": "W Mertoli, niewielkiej miejscowości na wschodzie Portugalii, odkryto nekropolię z epoki żelaza. Badania prowadzi zespół archeolożki Any Miguel z Portugalskiego Instytutu Archeologicznego w Lizbonie. Odkryto już blisko 50 grobów, choć większość pochodzi z II i I wieku p.n.e., a cmentarz istniał już w VII wieku p.n.e. Badacze znaleźli też pozostałości dawnego portu rzecznego nad Gwadianą. Przedmioty z żelaza, kości i ceramika sprowadzana z różnych stron świata wskazują, że miasto odgrywało ważną rolę w handlu na Półwyspie Iberyjskim ponad 2,6 tys. lat temu.",
+   "kategoria": "sci",
+   "kraj": "PT",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116162%2Cportugalia-odkryta-w-mertoli-nekropolia-dowodzi-jej-waznej-roli-w-epoce",
+   "data": "2026-11-29T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "307ca38e4479",
+   "tytul": "Na Politechnice Poznańskiej otwarto Laboratorium Nanospektroskopii SPOTLab",
+   "lead": "Na Politechnice Poznańskiej w piątek otwarto Laboratorium Nanospektroskopii SPOTLab, działające w Instytucie Fizyki. Zainstalowana aparatura za 7,8 mln zł pozwala oglądać materiały w skali pojedynczych nanometrów oraz analizować ich skład chemiczny i właściwości fizyczne. Uczelnia uważa ją za najnowocześniejszy tego typu system w Polsce. Badania można prowadzić w kontrolowanych warunkach, na przykład przy zmiennej temperaturze lub wilgotności, bez barwników fluorescencyjnych. Z laboratorium skorzystają studenci kilku wydziałów, a dofinansowanie z Ministerstwa Nauki i Szkolnictwa Wyższego wyniosło 7,425 mln zł.",
+   "kategoria": "sci",
+   "kraj": "PL",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116156%2Cna-politechnice-poznanskiej-otwarto-laboratorium-nanospektroskopii-spotlab",
+   "data": "2026-11-29T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "4417760229ee",
+   "tytul": "Japoński ogród zoologiczny jako pierwszy na świecie rozmnożył pingwina długoczubego metodą sztucznego zapłodnienia",
+   "lead": "Ogród zoologiczny Adventure World w japońskiej prefekturze Wakayama poinformował o pierwszym na świecie udanym rozmnożeniu pingwina długoczubego metodą sztucznego zapłodnienia. Pisklę wykluło się 28 października, a testy DNA wykazały, że ojcem jest inny osobnik, od którego pobrano nasienie. Samica przebywa obecnie poza zasięgiem zwiedzających i będzie można ją oglądać od marca przyszłego roku.",
+   "kategoria": "nature",
+   "kraj": "JP",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116149%2Cjaponia-pierwszy-pingwin-z-zagrozonego-gatunku-przyszedl-na-swiat-dzieki",
+   "data": "2026-11-29T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "c8a5ca6c023b",
    "tytul": "Charytatywna aukcja w Łodzi zbierała fundusze na sprzęt do leczenia nowotworów",
@@ -54,6 +132,19 @@
    "rozszerzony": true
   },
   {
+   "id": "aa029508e1cc",
+   "tytul": "Naukowcy z Caltech opracowali mikroroboty, które dostarczają leki do mózgu i ulegają biodegradacji",
+   "lead": "Badacze z Caltech stworzyli maleńkie struktury przypominające asymetryczne balony, które mogą przenosić leczenie do mózgu. Mogłyby pomóc w leczeniu zaburzeń neurologicznych i niektórych nowotworów, a po wykonaniu zadania rozkładają się w organizmie. To wczesny etap badań.",
+   "kategoria": "sci",
+   "kraj": "US",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
+   "data": "2026-11-28T16:30:11+00:00",
+   "przetlumaczone": true,
+   "wstepne": true,
+   "rozszerzony": true
+  },
+  {
    "id": "f743425dd9b5",
    "tytul": "Znaleziona walizka z kilkunastoma tysiącami złotych trafiła na policję",
    "lead": "W Rzeszowie 68-letnia kobieta, sprzątając mieszkanie, wyrzuciła do śmietnika neseser męża, przekonana, że jest pusty. W środku znajdowało się jednak około 11,6 tys. zł. Walizkę znalazła 80-letnia seniorka, która zamiast zatrzymać pieniądze, powiadomiła policję. Dzielnicowi ustalili właściciela i przekazali mu gotówkę. Mężczyzna był wdzięczny seniorce za uczciwość.",
@@ -76,6 +167,19 @@
    "url": "https://radiolodz.pl/lodzkie-fundacje-szukaja-wolontariuszy,691999/",
    "data": "2026-11-28T14:57:42+00:00",
    "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "200f1d3db210",
+   "tytul": "Tajemniczy „Banana Man” jeździ na rowerze po miasteczku Linton w Indianie i sprawia mieszkańcom radość",
+   "lead": "Od kilku miesięcy w miasteczku Linton w stanie Indiana pojawia się tajemniczy jeździec znany jako „Banana Man”. Nagrania krążące w mediach społecznościowych pokazują młodego chłopca, który na rowerze objeżdża miasto. Jego obecność łączy mieszkańców i przynosi uśmiech wielu osobom.",
+   "kategoria": "people",
+   "kraj": "US",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
+   "data": "2026-11-28T13:19:37+00:00",
+   "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
   },
@@ -314,19 +418,6 @@
    "rozszerzony": true
   },
   {
-   "id": "d076f72646ad",
-   "tytul": "Falco otrzymała nerkę od zmodyfikowanej genetycznie świni",
-   "lead": "Falco od lat choruje na schyłkową niewydolność nerek i musiała regularnie korzystać z dializ w domu, co bardzo ograniczało jej codzienne życie. 22 listopada 2025 roku przeszła przeszczep nerki pochodzącej od zmodyfikowanej genetycznie świni. Po zabiegu jej funkcjonowanie ma wrócić niemal do stanu sprzed choroby. Wcześniejsze operacje tego typu kończyły się usunięciem narządu, a najdłużej działający przeszczep, u Toma Andrew, funkcjonował 271 dni.",
-   "kategoria": "med",
-   "kraj": "ŚW",
-   "zrodlo": "RMF24",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-dostala-nerke-od-swini-pobila-dotychczasowe-rekordy,nIdn,1027977",
-   "data": "2026-11-27T11:15:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": true,
-   "rozszerzony": true
-  },
-  {
    "id": "74ab28c6bd1a",
    "tytul": "MotoMikołaje zbierają datki w dwóch białostockich centrach handlowych",
    "lead": "Białostoccy MotoMikołaje w piątek i sobotę, 27–28 listopada, prowadzą zbiórkę w centrach handlowych Alfie i Jurowieckiej, a kweście towarzyszą wystawy motocykli i pokazy pierwszej pomocy. Wsparciem objęci zostaną wychowankowie placówek opiekuńczo-wychowawczych z kilku miejscowości regionu. Główna parada motocykli odbędzie się w Białymstoku 5 grudnia. W poprzednich latach przedświąteczne akcje grupy zebrały łącznie prawie 950 tys. zł.",
@@ -400,19 +491,6 @@
    "zrodlo": "RMF24",
    "url": "https://www.rmf24.pl/regiony/krakow/news-krakowianin-klimatycznym-czlowiekiem-roku-od-lat-walczy-o-na,nIdn,1027932",
    "data": "2026-11-27T08:50:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "02b0ab659e09",
-   "tytul": "Japoński zoo jako pierwsze na świecie rozmnożyło pingwina długoczubego metodą sztucznego zapłodnienia",
-   "lead": "Japoński ogród zoologiczny Adventure World jako pierwszy na świecie rozmnożył pingwina długoczubego dzięki sztucznemu zapłodnieniu. Narodziny samicy potwierdziły badania genetyczne. Gatunek jest zagrożony wyginięciem, a jego populacja w naturze systematycznie maleje, dlatego osiągnięcie może mieć znaczenie dla ochrony.",
-   "kategoria": "nature",
-   "kraj": "JP",
-   "zrodlo": "Polsat News",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-27/historyczny-sukces-w-japonskim-zoo-pierwszy-taki-przypadek-na-swiecie/",
-   "data": "2026-11-27T08:20:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
@@ -1806,19 +1884,6 @@
    "data": "2026-11-22T11:31:48+00:00",
    "przetlumaczone": false,
    "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "f3160d84acb0",
-   "tytul": "Politechnika Krakowska opracowuje gąbkę hemostatyczną do tamowania krwotoków",
-   "lead": "Naukowcy z Politechniki Krakowskiej opracowali gąbkę hemostatyczną, która ma tamować krwotoki bez wiedzy specjalistycznej. Materiał chłonie dużo krwi, tworzy fizyczną blokadę wypływu, działa antybakteryjnie i sprzyja regeneracji tkanek. Powstał z surowców nieodzwierzęcych, więc może być bezpieczny także dla alergików. Zgłoszenia patentowe są już złożone w kraju i za granicą, a zespół przygotowuje spółkę spin-off oraz badania kliniczne.",
-   "kategoria": "sci",
-   "kraj": "PL",
-   "zrodlo": "RMF24",
-   "url": "https://www.rmf24.pl/fakty/nauka/news-wystarczy-przylozyc-do-rany-wynalazek-z-krakowa-moze-uratowa,nIdn,1026799",
-   "data": "2026-11-22T08:02:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": true,
    "rozszerzony": true
   }
  ]
