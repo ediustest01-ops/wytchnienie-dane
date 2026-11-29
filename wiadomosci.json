@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-11-28T20:58:57.651161+00:00",
+ "aktualizacja": "2026-11-29T02:10:17.490437+00:00",
  "wiesci": [
   {
    "id": "c8a5ca6c023b",
@@ -1819,45 +1819,6 @@
    "data": "2026-11-22T08:02:00+00:00",
    "przetlumaczone": false,
    "wstepne": true,
-   "rozszerzony": true
-  },
-  {
-   "id": "31c954dad3ac",
-   "tytul": "Białko z nerek może chronić naczynia krwionośne",
-   "lead": "Badacze z Uniwersytetu Kolorado opisali białko nerkowe TMEM174, które reguluje poziom fosforanów we krwi. W badaniach na zwierzętach jego niedobór sprzyjał sztywnieniu naczyń krwionośnych i skracał życie, zwłaszcza przy diecie bogatej w fosforany. Białko równoważy działanie innego białka, NPT2A, spowalniając reabsorpcję fosforanów. Wyniki mogą mieć znaczenie dla pacjentów z przewlekłą chorobą nerek, a autorzy mają nadzieję na nowe metody leczenia.",
-   "kategoria": "med",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C115979%2Cbialko-z-nerek-chroni-naczynia-krwionosne.html",
-   "data": "2026-11-22T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": true,
-   "rozszerzony": true
-  },
-  {
-   "id": "4ef895717e9f",
-   "tytul": "Nowe podejście do rezonansu magnetycznego może pozwolić wcześniej wykryć stłuszczenie wątroby",
-   "lead": "Zespół z japońskiego QST opracował sondę molekularną, dzięki której rezonans magnetyczny może pokazać aktywność enzymu PON w wątrobie. W mysich modelach aktywność ta spadała wraz z postępem stłuszczenia i zapalenia wątroby. Dzięki hiperpolaryzacji sygnał wzmocniono ponad 200 tysięcy razy, a skan trwał około 20 sekund. Metoda może w przyszłości pomóc wykrywać choroby wcześniej i lepiej planować leczenie.",
-   "kategoria": "med",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116004%2Cnowe-podejscie-do-rezonansu-magnetycznego-moze-wczesniej-wykryc",
-   "data": "2026-11-22T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": true,
-   "rozszerzony": true
-  },
-  {
-   "id": "b280d84fc17f",
-   "tytul": "Dwa duże teleskopy dołączą do obserwatorium promieniowania gamma na półkuli południowej",
-   "lead": "Południowe obserwatorium promieniowania gamma CTAO w Chile dostanie dwa własne duże teleskopy, a łącznie będzie ich 53. Nowa konfiguracja „Beta” zwiększy czułość placówki: dwukrotnie w zakresie 50–80 GeV, o około jedną czwartą w szerszym. Obecnie ukończono drogi i fundamenty pod mniejsze i średnie teleskopy, a do końca roku mają powstać fundamenty pod duże. W projekcie uczestniczy około 1500 naukowców i inżynierów z 25 krajów, w tym Polska.",
-   "kategoria": "sci",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116052%2Cdwa-duze-teleskopy-dolacza-do-obserwatorium-promieniowania-gamma-na-polkuli",
-   "data": "2026-11-22T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
    "rozszerzony": true
   }
  ]
