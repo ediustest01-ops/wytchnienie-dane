@@ -1,6 +1,58 @@
 {
- "aktualizacja": "2026-12-04T19:11:15.365320+00:00",
+ "aktualizacja": "2026-12-05T01:52:34.123427+00:00",
  "wiesci": [
+  {
+   "id": "388275346da0",
+   "tytul": "Żydowska organizacja non-profit pomaga synagogom w sześciu stanach przejść na energię słoneczną",
+   "lead": "Jewish Solar Challenge, działające od 2021 roku, pomaga żydowskim szkołom, obozom i synagogom przejść na energię słoneczną dzięki dotacjom i pomocy przy instalacji. Tuż przed Chanuką organizacja przyznała ośmiu zborom z sześciu stanów niemal 300 tys. dolarów. Według założyciela Mitchella Schwartza zbory zaoszczędzą łącznie około 96 tys. dolarów rocznie, a w kilku przypadkach panele pokryją niemal cały prąd. Od początku działalności organizacja przekazała ponad 1,2 mln dolarów.",
+   "kategoria": "people",
+   "kraj": "US",
+   "zrodlo": "Good Good Good",
+   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
+   "data": "2026-12-04T21:07:00+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "47d1863e7ee4",
+   "tytul": "W Zamościu trwa zbiórka darów dla dzieci w ramach akcji „Pomóż Dzieciom Przetrwać Zimę”",
+   "lead": "W ośmiu sklepach PSS Społem w Zamościu wolontariusze zbierają do niedzieli 6 grudnia żywność o długim terminie przydatności, słodycze i środki czystości. Zbiórka jest częścią akcji „Pomóż Dzieciom Przetrwać Zimę”.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Lublin",
+   "url": "https://radio.lublin.pl/2026/12/pomoz-dzieciom-przetrwac-zime-w-zamosciu-trwa-zbiorka-darow/",
+   "data": "2026-12-04T20:53:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "1c3138477ede",
+   "tytul": "Osiem młodzieżowych projektów klimatycznych z Rzeszowa otrzymało wsparcie w wysokości 50 tys. dolarów",
+   "lead": "Osiem młodzieżowych projektów klimatycznych z Rzeszowa otrzymało łącznie 50 tys. dolarów na działania na rzecz lepszego klimatu w mieście. Spośród 20 zgłoszonych pomysłów wybrano najlepsze w konkursie Funduszu Młodzieżowych Inicjatyw Klimatycznych. Środki pochodzą z programu Youth Climate Action Fund, wspieranego przez fundację Bloomberga, a przeznacza je Miasto Rzeszów.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Rzeszów",
+   "url": "https://radio.rzeszow.pl/380191/50-tysiecy-dolarow-na-projekty-klimatyczne-w-rzeszowie-nagrodzono-osiem-inicjatyw-mlodziezy/",
+   "data": "2026-12-04T19:45:09+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "ed377889f81c",
+   "tytul": "Ponad 140 sześciolatków z Lublina dostało bezpłatne zajęcia pływackie",
+   "lead": "Ponad 140 sześciolatków z Lublina otrzymało wyprawki na bezpłatne zajęcia pływackie w ramach 13. edycji programu „Lubelskie Pływające Przedszkolaki”. Dzięki niemu dzieci z rodzin będących w trudnej sytuacji materialnej mogą nauczyć się pływać bez ponoszenia kosztów.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Lublin",
+   "url": "https://radio.lublin.pl/2026/12/bezplatne-lekcje-plywania-dla-najmlodszych-kolejna-edycja-programu-w-lublinie-zdjecia/",
+   "data": "2026-12-04T19:26:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "82446e5079e1",
    "tytul": "Wielka Uliczna Zbiórka Darów w Lublinie już w niedzielę 6 grudnia",
@@ -67,6 +119,19 @@
    "rozszerzony": true
   },
   {
+   "id": "af7764d6c904",
+   "tytul": "Gala charytatywna „Warto jest pomagać” odbędzie się 19 grudnia w Zielonej Górze",
+   "lead": "19 grudnia w hali CRS w Zielonej Górze odbędzie się 22. Koncert–Gala Charytatywna „Warto jest pomagać”, której celem jest wsparcie potrzebujących. Na scenie wystąpią m.in. Andrzej Krzywy, Krystyna Giżowska, Paweł Stasiak, Halina Benedyk, Kasia Dereń, Filip Mettler i Rademenez. Program uzupełnią artyści Acroart, Małgorzata Romanowska oraz Grzegorz Hryniewicz.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Zachód",
+   "url": "https://zachod.pl/1601645/gwiazdy-polskiej-sceny-i-40-osobowa-orkiestra-zagraja-w-szczytnym-celu-zbliza-sie-gala-warto-jest-pomagac-w-zielonej-gorze/",
+   "data": "2026-12-04T12:47:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
    "id": "7c625e0a4ac4",
    "tytul": "Radio Olsztyn zakończyło zbiórkę „Zima z pupilem” dla kotów z Elbląga",
    "lead": "Zakończyła się kolejna edycja akcji charytatywnej Radia Olsztyn „Zima z pupilem”. Pomoc trafi do kotów pod opieką Stowarzyszenia „DaKota” w Elblągu.",
@@ -80,6 +145,19 @@
    "rozszerzony": true
   },
   {
+   "id": "2659d255f5d4",
+   "tytul": "Mikołajki w zielonogórskim schronisku dla zwierząt. Będą spacery z psami i zajęcia dla dzieci",
+   "lead": "W zielonogórskim schronisku dla bezdomnych zwierząt przy ulicy Szwajcarskiej 6 grudnia odbędą się mikołajki z czworonogami. Od 10.00 do 12.00 odwiedzający mogą wyjść na spacer z jednym z psów ze schroniska. Później przewidziano zajęcia dla dzieci, m.in. wykonywanie choinkowych ozdób z imionami podopiecznych oraz malowanie twarzy. Dalszy ciąg programu dla najmłodszych zaplanowano na godziny 14.00–16.00.",
+   "kategoria": "nature",
+   "kraj": "PL",
+   "zrodlo": "Radio Zachód",
+   "url": "https://zachod.pl/1601641/mikolajki-w-schronisku-zielonogorskie-psiaki-czekaja-na-gosci/",
+   "data": "2026-12-04T12:03:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
    "id": "1aa2a1d3d4ca",
    "tytul": "Ludzie przewozili zwierzęta przez morze wcześniej, niż sądzono",
    "lead": "Na wyspie Fordata w archipelagu Tanimbar archeolodzy znaleźli szczątki dwóch gatunków torbaczy: walabii zwinnej i pademelona. Ich wiek, około 42 tysięcy lat, sugeruje, że zwierzęta trafiły tam wraz z pierwszymi ludźmi, choć żadne zapisy nie potwierdzają ich obecności na wyspie. Słabo pływające walabie najpewniej przewieziono przez ponad 100-kilometrowy odcinek morza, co świadczy o przemyślanej żegludze. Odkrycie sugeruje też, że ludzie przemieszczali się w obu kierunkach, a populacje walabii na Tanimbar wymarły między XVII a XIX wiekiem.",
@@ -88,6 +166,32 @@
    "zrodlo": "RMF24",
    "url": "https://www.rmf24.pl/fakty/nauka/news-ludzie-przewozili-zwierzeta-przez-morze-znacznie-wczesniej-n,nIdn,1029005",
    "data": "2026-12-04T12:02:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "efb7eee79dfe",
+   "tytul": "W SP 20 w Gorzowie odbył się 29. koncert charytatywny",
+   "lead": "W Szkole Podstawowej nr 20 przy ulicy Szarych Szeregów w Gorzowie odbył się świąteczny koncert charytatywny pod hasłem „I Ty możesz zostać Świętym Mikołajem”. Na scenie wystąpiły lokalne grupy taneczne. Jak przekazała wicedyrektor szkoły Dorota Lisowska, wydarzenie miało też pokazać najmłodszym, jak ważna jest wrażliwość na potrzeby innych. Połączenie występów z pomocą potrzebującym było więc główną ideą tego wydarzenia.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Zachód",
+   "url": "https://zachod.pl/1601702/polaczyli-swiateczne-wystepy-z-pomaganiem-za-nami-29-koncert-charytatywny-w-sp-20-w-gorzowie/",
+   "data": "2026-12-04T11:38:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "9439287f1240",
+   "tytul": "Przypadkowy świadek wyciągnął kierowcę skutera z torów tuż przed nadjeżdżającym pociągiem",
+   "lead": "W wietnamskim Da Nang kierowca skutera wjechał w opuszczony szlaban na przejeździe kolejowym i spadł na tory, tracąc przytomność. Ściągnął go stamtąd 59-letni mężczyzna, który zatrzymał się przed przejazdem, a skład zdążył awaryjnie zahamować. Poszkodowany trafił do szpitala z połamanymi żebrami i drobnymi urazami nosa i stopy. Polskie przepisy zmieniono w listopadzie: za wjazd na przejazd mimo zamkniętych rogatek grozi utrata prawa jazdy na trzy miesiące i mandat 2 tys. zł.",
+   "kategoria": "rescue",
+   "kraj": "VN",
+   "zrodlo": "Interia",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-sekunda-od-tragedii-wyciagnal-mezczyzne-spod-kol-nadjezdzaja,nId,23583310",
+   "data": "2026-12-04T11:10:53+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
@@ -925,19 +1029,6 @@
    "rozszerzony": true
   },
   {
-   "id": "72153d02c07b",
-   "tytul": "Przed Wielką Uliczną Zbiórką Darów trwa tydzień akcji Pomóż Dzieciom Przetrwać Zimę",
-   "lead": "Trwa gorący tydzień akcyjny poprzedzający Wielką Uliczną Zbiórkę Darów, realizowany w ramach akcji Pomóż Dzieciom Przetrwać Zimę. Przytoczone wypowiedzi pokazują, czym jest pomaganie: dzieleniem się z kimś tym, czego mu brakuje, tak aby mógł poczuć się lepiej i cieszyć się. Jedna z rozmówczyń mówi, że chętnie podzieliłaby się tym, co ma.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Lublin",
-   "url": "https://radio.lublin.pl/2026/11/w-niedziele-wielka-uliczna-zbiorka-darow-goracy-tydzien-akcji-pdpz/",
-   "data": "2026-11-30T18:07:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
    "id": "9d5ceed5aac7",
    "tytul": "Unikatowe zapisy ręką Chopina przekazane polskiemu muzeum",
    "lead": "Do polskich zbiorów trafia pierwsze paryskie wydanie trzech nokturnów op. 9 z 1832 roku z odręcznymi adnotacjami Fryderyka Chopina. Egzemplarz udało się pozyskać poza aukcją w Paryżu dzięki staraniom prezesa Polskiej Fundacji Narodowej, Macieja Szudka, który porozumiał się z dotychczasowym właścicielem, Oscarem Schaferem. Warunkiem sprzedaży było przekazanie partytury do zbiorów publicznych w Polsce, najlepiej do Muzeum Fryderyka Chopina. Zapiski obejmują korekty błędów drukarskich, oznaczenia palcowania i alternatywną wersję kadencji.",
@@ -1493,58 +1584,6 @@
    "url": "https://radiogdansk.pl/wiadomosci/2026/11/28/program-bezplatnych-szczepien-przeciw-hpv-rozszerzono-o-mlodych-doroslych/",
    "data": "2026-11-28T06:37:30+00:00",
    "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "bc3d40105059",
-   "tytul": "Nanomaszyny mogą pomagać hamować wzrost nowotworów",
-   "lead": "Naukowcy z Institute of Science Tokyo opracowali nanonośnik powstający z kwasu taninowego i polimerów z kwasem fenyloboronowym. Otacza on białko Cas9 wraz z przewodnikiem RNA, chroniąc je przed rozkładem oraz ułatwiając dotarcie do guza i wnikanie do komórek. U myszy edycja DNA w tkance nowotworowej udała się w 37,2 proc. przypadków, wobec 1,5 proc. dla wolnych kompleksów. Nanokompleksy z PLK1 znacząco hamowały wzrost guzów HeLa, a te z KRAS G13D opóźniły rozwój guzów HCT116, choć edycji tego genu nie potwierdzono ilościowo.",
-   "kategoria": "med",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116104%2Cnanomaszyny-pomagaja-hamowac-wzrost-nowotworow.html",
-   "data": "2026-11-28T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": true,
-   "rozszerzony": true
-  },
-  {
-   "id": "3f8641e6392c",
-   "tytul": "Naukowcy zbadali styk jednego z ramion spiralnych Drogi Mlecznej z jej poprzeczką",
-   "lead": "Naukowcy z Uniwersytetu w Sydney przeprowadzili symulacje komputerowe fragmentu ramienia Węgielnicy, które łączy się z centralną poprzeczką Drogi Mlecznej. Okazało się, że powstawanie nowych gwiazd przebiega tu inaczej niż w podobnych galaktykach z sąsiedztwa, gdzie zwykle jest hamowane wzdłuż frontów fal uderzeniowych. W Drodze Mlecznej zachodzi ono właśnie wzdłuż nich. Wyniki sugerują też, że część obszaru dotąd uznawanego za ramię może być raczej krawędzią poprzeczki. Badania, opublikowane w „Nature Astronomy”, pozwoliły również oszacować jej rozmiar, który sięga około 14 tysięcy lat świetlnych od centrum galaktyki.",
-   "kategoria": "sci",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116148%2Czbadano-styk-jednego-z-ramion-spiralnych-drogi-mlecznej-z-jej-poprzeczka",
-   "data": "2026-11-28T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "19659d113a54",
-   "tytul": "Kolorowe malowidła na przejściach i pasach rowerowych wiążą się z mniejszą liczbą wypadków w USA",
-   "lead": "Badania prowadzone na amerykańskich skrzyżowaniach sugerują, że kolorowe malowidła na nawierzchni, połączone z innymi poprawami bezpieczeństwa, mogą sprzyjać ostrożniejszej jeździe. Przy kolorowych przejściach dla pieszych i pasach rowerowych zanotowano o 32% mniej kolizji samochodów oraz o 52% mniej wypadków z udziałem pieszych i rowerzystów. Proste zmiany w przestrzeni ulicy mogą więc realnie poprawiać bezpieczeństwo.",
-   "kategoria": "sci",
-   "kraj": "US",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/asphalt-artworks-seems-to-make-people-drive-more-safely-new-studies-find/",
-   "data": "2026-11-27T19:40:42+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "4b9272888e35",
-   "tytul": "W Tulsie automat z pomocą dla bezdomnych pozwala wolontariuszom rozdawać koce i posiłki",
-   "lead": "W nagraniu, które rozeszło się w sieci, mężczyzna z psem podchodzi do czerwonego automatu przypominającego paczkomat. Zamiast paczki wyjmuje z niego koc, posiłek i karmę dla psa. Był bezdomnym mieszkańcem Tulsy w stanie Oklahoma. Z opisu wynika, że automat pozwala każdemu w kraju zgłosić się jako wolontariusz i rozdawać pomoc osobom bezdomnym.",
-   "kategoria": "people",
-   "kraj": "US",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
-   "data": "2026-11-27T19:30:37+00:00",
-   "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
   }
