@@ -1,5 +1,5 @@
 {
- "czas": "2026-12-06T10:28:54.264955+00:00",
+ "czas": "2026-12-06T19:20:30.937273+00:00",
  "zrodla": {
   "https://www.polsatnews.pl/rss/polska.xml": 50,
   "https://www.polsatnews.pl/rss/swiat.xml": 50,
@@ -8,15 +8,15 @@
   "https://naukawpolsce.pap.pl/all/rss.xml": 10,
   "https://www.rmf24.pl/feed": 50,
   "https://wydarzenia.interia.pl/feed": 50,
-  "https://radio.lublin.pl/feed/": "10 wpisów, po filtrze 5",
-  "https://radiogdansk.pl/feed": "10 wpisów, po filtrze 4",
+  "https://radio.lublin.pl/feed/": "10 wpisów, po filtrze 4",
+  "https://radiogdansk.pl/feed": "10 wpisów, po filtrze 2",
   "https://www.radiokielce.pl/feed": "10 wpisów, po filtrze 1",
-  "https://www.radio.rzeszow.pl/feed": "10 wpisów, po filtrze 3",
-  "https://www.radio.bialystok.pl/rss": "15 wpisów, po filtrze 4",
-  "https://radioolsztyn.pl/rss": "100 wpisów, po filtrze 31",
-  "https://www.radiolodz.pl/rss": "10 wpisów, po filtrze 2",
-  "https://zachod.pl/feed": "100 wpisów, po filtrze 22",
-  "https://www.rdc.pl/feed/": "10 wpisów, po filtrze 5",
+  "https://www.radio.rzeszow.pl/feed": "10 wpisów, po filtrze 0",
+  "https://www.radio.bialystok.pl/rss": "15 wpisów, po filtrze 2",
+  "https://radioolsztyn.pl/rss": "100 wpisów, po filtrze 36",
+  "https://www.radiolodz.pl/rss": "10 wpisów, po filtrze 4",
+  "https://zachod.pl/feed": "100 wpisów, po filtrze 18",
+  "https://www.rdc.pl/feed/": "10 wpisów, po filtrze 4",
   "https://www.goodnewsnetwork.org/feed/": 50,
   "https://reasonstobecheerful.world/feed/": 10,
   "https://www.optimistdaily.com/feed/": 10,
@@ -24,13 +24,13 @@
   "https://www.theguardian.com/world/series/the-upside/rss": 20
  },
  "zajawki": {
-  "probowano": 12,
-  "z_artykulu": 3,
-  "z_rss": 9,
+  "probowano": 4,
+  "z_artykulu": 2,
+  "z_rss": 2,
   "bez_tekstu": 0,
-  "gotowe": 12
+  "gotowe": 4
  },
  "bledy": [],
- "dobrych_nowych": 12,
+ "dobrych_nowych": 5,
  "razem": 132
 }

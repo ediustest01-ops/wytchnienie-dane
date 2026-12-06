@@ -1,6 +1,45 @@
 {
- "aktualizacja": "2026-12-06T10:28:54.264955+00:00",
+ "aktualizacja": "2026-12-06T19:20:30.937273+00:00",
  "wiesci": [
+  {
+   "id": "1a4c02b07530",
+   "tytul": "Ponad 250 biegaczy pobiegło w charytatywnym biegu „Dobro Wraca” dla dzieci z domów dziecka",
+   "lead": "Ponad 250 biegaczy wzięło udział w siódmej edycji charytatywnego biegu „Dobro Wraca”. Trasa prowadziła z Kisielic do Iławy, a uczestnicy mierzyli się z zimową aurą. Celem wydarzenia było wsparcie dzieci przebywających w domach dziecka w Suszu i Kisielicach. Mimo chłodnej pogody impreza przyciągnęła wielu uczestników, a sportowe zmagania połączyły się z pomocą najmłodszym.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Olsztyn",
+   "url": "https://radioolsztyn.pl/sportowe-emocje-i-wielkie-serca-siodma-edycja-biegu-dobro-wraca/01904724",
+   "data": "2026-12-06T15:44:57+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "a9e731857dcf",
+   "tytul": "Motocykliści z Żagania zbierali prezenty dla dzieci z domu dziecka w Szprotawie",
+   "lead": "Kilkudziesięciu członków motocyklowej grupy Wataha Żagań zaprezentowało swoje maszyny na placu Słowiańskim. Pokaz był częścią charytatywnej zbiórki dla podopiecznych domu dziecka w Szprotawie. Każdy mógł się włączyć, przynosząc maskotkę lub inny drobny prezent, a w zamian mógł zrobić zdjęcie na wybranym motocyklu.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Zachód",
+   "url": "https://zachod.pl/1602446/przedswiateczna-akcja-charytatywna-motocyklistow-z-zagania/",
+   "data": "2026-12-06T13:08:07+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "9f5bda5af0e4",
+   "tytul": "Przemysław Szaliński od dziecka organizuje imprezy charytatywne dla chorych dzieci",
+   "lead": "Przemysław Szaliński, założyciel i prezes fundacji „Przemek Dzieciom”, swoją działalność charytatywną rozpoczął jako 13-latek. Jego pierwsza impreza pomogła zebrać pieniądze na nowy wózek dla chorego kolegi z gimnazjum w Gdańsku. Droga nie zawsze była łatwa, bo współpraca z wieloma znanymi osobami zaczynała się często z trudem, a on sam mierzył się z plotkami i zarzutami wobec swoich działań. Mimo to kupowany przez fundację sprzęt pomaga dzieciom w całym województwie. O swojej drodze opowiedział w audycji „Facet na Luzie” u Sławomira Siezieniewskiego.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Gdańsk",
+   "url": "https://radiogdansk.pl/audycje/facet-na-luzie/2026/12/06/przemyslaw-szalinski-pomaga-dzieciom-na-luzie/",
+   "data": "2026-12-06T12:10:25+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "2565c23562a4",
    "tytul": "W Starym Kurowie premiera „Legendy o Bazyliszku”. Wystąpili podopieczni domu samopomocy i młodzież",
@@ -139,6 +178,19 @@
    "kraj": "PL",
    "zrodlo": "Nauka w Polsce",
    "url": "https://naukawpolsce.pl/aktualnosci/news%2C116281%2Cslaskie-wyloniono-pieciu-laureatow-nagrody-pop-science-podczas-slaskiego",
+   "data": "2026-12-06T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "396d9c6165c7",
+   "tytul": "Na Politechnice Poznańskiej otwarto laboratorium dostosowane do potrzeb osób niepełnosprawnych",
+   "lead": "W piątek na Politechnice Poznańskiej otwarto Laboratorium Biologii Środowiska i Biotechnologii, w pełni dostosowane do potrzeb osób z niepełnosprawnościami. Inwestycja kosztowała około miliona złotych, a pomieszczenie przystosowano m.in. dla osób w spektrum autyzmu i niedowidzących. Studenci z niepełnosprawnościami i bez nich mogą pracować przy tych samych stanowiskach, w tym samym czasie i na równych zasadach. Rektor uczelni, prof. Teofil Jesionowski, wskazał stoły o odpowiedniej wysokości, większe odległości między nimi, ciche miejsce do wyciszenia oraz rzutnik obrazu z mikroskopu.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116267%2Cna-politechnice-poznanskiej-otwarto-laboratorium-w-pelni-dostosowane-do",
    "data": "2026-12-06T00:00:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
@@ -1663,58 +1715,6 @@
    "data": "2026-11-29T23:08:14+00:00",
    "przetlumaczone": true,
    "wstepne": true,
-   "rozszerzony": true
-  },
-  {
-   "id": "3ea4688761ba",
-   "tytul": "Shedeur Sanders zapłacił za zakupy osób stojących w kolejce w sklepie w Cleveland",
-   "lead": "We wtorek przed Świętem Dziękczynienia, gdy wózki klientów były pełne indyka, farszu i bułek, zawodnik NFL Shedeur Sanders wszedł do sklepu w Cleveland w stanie Ohio i zapłacił za zakupy osób stojących w kolejce. Przejął środkową kasę w sklepie Dave's Market. Shedeur jest synem Deiona Sandersa i obecnie zawodnikiem rezerwowym drużyny Browns.",
-   "kategoria": "people",
-   "kraj": "US",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
-   "data": "2026-11-29T15:42:22+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "20b88fedd544",
-   "tytul": "37 łóżek szpitalnych ze Szwajcarii trafiło do DPS-u w Iławie",
-   "lead": "Dom Pomocy Społecznej w Iławie otrzymał 37 elektrycznie sterowanych łóżek szpitalnych, które wycofano z placówek w Szwajcarii. Koordynator akcji charytatywnej Maciej Olipra z Fundacji Pałac w Jaśkowie zapewnia, że choć sprzęt jest używany, jest w bardzo dobrym stanie technicznym. Przed wyjazdem na TIR-a każde łóżko jest sprawdzane.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Olsztyn",
-   "url": "https://radioolsztyn.pl/kilkadziesiat-lozek-szpitalnych-ze-szwajcarii-trafilo-do-dps-u-w-ilawie/01903603",
-   "data": "2026-11-29T15:06:35+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "348a73715370",
-   "tytul": "Uczestnicy wyprawy nad Limajno zebrali pięć worków śmieci",
-   "lead": "Fundacja Dalekiego Zasięgu połączyła obserwację ptaków i poznawanie przyrody ze sprzątaniem okolic jeziora Limajno w gminie Dobre Miasto. Podczas niedzielnej wyprawy uczestnicy przeszli około 10 kilometrów i zbierali odpady pozostawione nad jeziorem oraz w okolicznych lasach. W ciągu trzech godzin udało im się napełnić pięć worków.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Olsztyn",
-   "url": "https://radioolsztyn.pl/przyrodnicza-wyprawa-nad-limajno-uczestnicy-zebrali-piec-workow-smieci/01903608",
-   "data": "2026-11-29T13:48:46+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "42a50e23f039",
-   "tytul": "Kino Tęcza otwiera się 28–29 listopada 2026 roku. Wstęp na wydarzenia otwarcia jest bezpłatny",
-   "lead": "Centrum Kultury Filmowej im. Andrzeja Wajdy przygotowało trzydniowy program otwarcia Kina Tęcza. Pierwsze dwa dni obejmują bezpłatne pokazy, rozmowy, wystawy i wydarzenia dla dzieci. W sobotę widzowie zobaczą m.in. „Dobrego chłopca” Jana Komasy i „Orlando” Sally Potter, a pokaz otworzyła aktorka Tilda Swinton. W niedzielę zaplanowano „Dramę” Kristoffera Borgliego, „Violettę Villas” Karoliny Bielawskiej i „Wakacje pana Hulot”. W poniedziałek, 30 listopada, odbędzie się program poświęcony Andrzejowi Wajdzie. Liczba miejsc jest ograniczona.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio dla Ciebie",
-   "url": "https://www.rdc.pl/aktualnosci/kultura/tecza-powraca-na-zoliborz-niezwykla-historia-kina-wyczarowanego-z-kotlowni_fskbXw4f4KolL6U93MXZ",
-   "data": "2026-11-29T10:58:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
    "rozszerzony": true
   }
  ]
