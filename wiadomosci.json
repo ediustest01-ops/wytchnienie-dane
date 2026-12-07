@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-06T19:20:30.937273+00:00",
+ "aktualizacja": "2026-12-07T01:54:46.346617+00:00",
  "wiesci": [
   {
    "id": "1a4c02b07530",
@@ -1676,45 +1676,6 @@
    "data": "2026-11-30T08:57:17+00:00",
    "przetlumaczone": false,
    "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "96ee512cb2f7",
-   "tytul": "Teleskop na biegunie południowym stworzył mapę materii w odległym Wszechświecie",
-   "lead": "Astronomowie stworzyli najgłębszą jak dotąd mapę rozmieszczenia materii we Wszechświecie, opartą na soczewkowaniu grawitacyjnym promieniowania tła. Dane zebrał Teleskop Bieguna Południowego na Antarktydzie, a wyniki są zgodne z pomiarami innych projektów, m.in. satelity Planck. Badacze liczą, że pomoże ona lepiej poznać strukturę i ewolucję kosmosu oraz zagadki neutrin i inflacji.",
-   "kategoria": "sci",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116167%2Cteleskop-na-biegunie-poludniowym-wykonal-mape-materii-w-odleglym",
-   "data": "2026-11-30T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "f874a124ef62",
-   "tytul": "Na Ziemię wróciło dwoje członków misji Shenzhou-23 oraz pakistański tajkonauta",
-   "lead": "Kapsuła Shenzhou-23 wylądowała w poniedziałek w regionie Mongolii Wewnętrznej, według agencji Xinhua. Na pokładzie znalazł się 40-letni Muhammad Zeeshan Ali, pierwszy zagraniczny tajkonauta i pierwszy obywatel Pakistanu na orbicie, a także dwoje członków chińskiej załogi. Ali dotarł na stację Tiangong 25 listopada na pokładzie Shenzhou-24, przeprowadził cztery eksperymenty naukowe i wrócił w dobrym stanie zdrowia. Na stacji pozostała część załogi, w tym Zhu Yangzhu, który ma spędzić tam rok.",
-   "kategoria": "sky",
-   "kraj": "CN",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116173%2Cchiny-media-na-ziemie-powrocilo-dwoje-czlonkow-misji-shenzhou-23-oraz",
-   "data": "2026-11-30T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "fd20e72588c4",
-   "tytul": "Naukowcy z Colorado badają mikrowibracje w skrzydłach samolotów, które mogą obniżyć zużycie paliwa",
-   "lead": "Pasażerski odrzutowiec leci z prędkością 640 mph, a jego skrzydła są narażone na wiatr i turbulencje, które utrudniają pracę maszyny i obniżają jej efektywność. Badacze z University of Colorado Boulder sprawdzają, czy zaprojektowane mikroskopijne wibracje mogą przeciwdziałać turbulencjom i znacząco poprawić zużycie paliwa. Przypomniano, że komercyjne samoloty zużywają ponad 10 000 galonów paliwa lotniczego.",
-   "kategoria": "sci",
-   "kraj": "US",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
-   "data": "2026-11-29T23:08:14+00:00",
-   "przetlumaczone": true,
-   "wstepne": true,
    "rozszerzony": true
   }
  ]
