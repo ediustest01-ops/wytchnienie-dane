@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-09T00:48:04.053757+00:00",
+ "aktualizacja": "2026-12-09T12:52:15.822670+00:00",
  "wiesci": [
   {
    "id": "da88e578f012",
@@ -12,6 +12,97 @@
    "data": "2026-12-09T14:11:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "a3b463adaa2d",
+   "tytul": "Fundacja Misji Obywatelskiej zaprasza młodych z Podkarpacia do bezpłatnej Akademii",
+   "lead": "Fundacja Misji Obywatelskiej zaprasza młodych z Podkarpacia w wieku 15–29 lat do udziału w bezpłatnej Akademii Talentów Obywatelskich. Program jest skierowany do osób, które chcą wpływać na rozwój swojej miejscowości i realizować własne pomysły społeczne. Nie wymaga wcześniejszego doświadczenia. Z zapowiedzi wynika, że w Akademii weźmie udział około 30 osób.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Rzeszów",
+   "url": "https://radio.rzeszow.pl/381458/bezplatna-akademia-talentow-obywatelskich-ruszyl-nabor-mlodych-z-podkarpacia/",
+   "data": "2026-12-09T12:11:30+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "9863e22f684f",
+   "tytul": "Caritas Archidiecezji Lubelskiej organizuje Wigilię dla potrzebujących w Lublinie",
+   "lead": "W Lublinie przygotowywana jest Wigilia Miłosierdzia Caritas Archidiecezji Lubelskiej. Przy świątecznym stole ma zasiąść blisko tysiąc osób, przede wszystkim samotnych, bezdomnych i potrzebujących. Wolontariuszka Małgorzata Madej podkreśla, że to także okazja, by po prostu wspólnie spędzić czas.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Lublin",
+   "url": "https://radio.lublin.pl/2026/12/samotni-i-potrzebujacy-nie-beda-sami-caritas-archidiecezji-lubelskiej-organizuje-wigilie/",
+   "data": "2026-12-09T11:14:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "f3ed33f6a9e0",
+   "tytul": "Sonda Mars Odyssey zakończyła misję po ponad dwudziestu latach na orbicie Marsa",
+   "lead": "NASA zakończyła misję sondy 2001 Mars Odyssey, która przez ponad dwie dekady krążyła wokół Marsa. Powodem była awaria kolejnych kół reakcyjnych odpowiadających za orientację sondy: sprawne zostały dwa, a do stabilnej pracy potrzeba co najmniej trzech. Gdy 6 grudnia spadło ciśnienie w zbiorniku, stało się jasne, że paliwo się kończy, a 8 grudnia wysłano ostatnie komendy. Sonda była ważnym ogniwem łączności między łazikami na Marsie a Ziemią, a jej zadania przejmą nowsze sondy, m.in. Mars Reconnaissance Orbiter i MAVEN.",
+   "kategoria": "sky",
+   "kraj": "ŚW",
+   "zrodlo": "RMF24",
+   "url": "https://www.rmf24.pl/fakty/nauka/news-odyseja-sondy-mars-odyssey-dobiegla-konca,nIdn,1029587",
+   "data": "2026-12-09T10:12:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "965ae5a47947",
+   "tytul": "Jarmark św. Dominika w Gdańsku wpisany na Krajową listę dziedzictwa kulturowego",
+   "lead": "Tradycja Jarmarku św. Dominika w Gdańsku trafiła w listopadzie na Krajową listę niematerialnego dziedzictwa kulturowego. Kluczowy udział w przygotowaniu wniosku mieli naukowcy Uniwersytetu Gdańskiego. Przez rok poznawali dzieje imprezy, rozmawiali z jej uczestnikami i spisywali obyczaje, które przetrwały zmieniające się okoliczności historyczne.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Gdańsk",
+   "url": "https://radiogdansk.pl/audycje/radiowo-naukowo/2026/12/09/poznaj-historie-dwoch-gdanskich-jarmarkow/",
+   "data": "2026-12-09T10:10:08+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "e7945075cff7",
+   "tytul": "Krosno chce magazynować ciepło pod ziemią. Eksperci sprawdzą możliwości",
+   "lead": "Krośnieński Holding Komunalny podpisał porozumienie o współpracy z Instytutem Nafty i Gazu – Państwowym Instytutem Badawczym. Ma ono posłużyć wypracowaniu rozwiązań, które poprawią działanie miejskiego systemu ciepłowniczego. Jednym z rozważanych pomysłów jest podziemny magazyn ciepła przy Elektrociepłowni Krosno, realizowany w ramach projektu „Waste to Heat” z udziałem norweskiego instytutu NORCE.",
+   "kategoria": "sci",
+   "kraj": "PL",
+   "zrodlo": "Radio Rzeszów",
+   "url": "https://radio.rzeszow.pl/381436/krosno-chce-magazynowac-cieplo-pod-ziemia-eksperci-sprawdza-mozliwosci/",
+   "data": "2026-12-09T09:57:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": true,
+   "rozszerzony": true
+  },
+  {
+   "id": "15969a28c3a0",
+   "tytul": "Koła naukowe z Krakowa i Wrocławia nagrodzone w konkursie StRuNa 2026",
+   "lead": "W 16. edycji konkursu „StRuNa 2026” nagrodę za całokształt działalności zdobyło Koło Naukowe Polimerów InnoPUR z Politechniki Krakowskiej. Projektem roku jury uznało badanie „Co czują Wrocławianie?” Koła Naukowo-Artystycznego z Akademii Muzycznej we Wrocławiu. W konkursie, organizowanym przez fundację „Fundusz Pomocy Studentom”, rywalizowało 322 zespoły studentów i doktorantów. Nagrody przyznano także w kategoriach medycznej, technicznej i artystycznej, a jury wyróżniło 19 zespołów i opiekunów.",
+   "kategoria": "sci",
+   "kraj": "PL",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116333%2Cprzyznano-struny-2026-kola-naukowe-z-krakowa-i-wroclawia-z-nagrodami-za",
+   "data": "2026-12-09T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "8f2ed2e0193d",
+   "tytul": "Naukowcy z Lund zsyntetyzowali chetominę, związek z pleśni o możliwym działaniu przeciwnowotworowym",
+   "lead": "Naukowcy z Uniwersytetu w Lund w Szwecji opracowali metodę syntezy chetominy, naturalnego związku zawierającego siarkę, wytwarzanego przez pleśń. Dotąd badania nad nim były utrudnione, bo naturalny produkt jest bardzo drogi, a jego chemiczne wytworzenie było niezwykle trudne i dawało zaledwie kilka miligramów substancji. Nowa metoda pozwala uzyskać ilości liczone w gramach w ciągu kilku tygodni, co ułatwi dokładniejsze poznanie właściwości związku. Wstępne badania sugerują, że niektóre jego warianty mogą być nawet skuteczniejsze od oryginału. Wyniki opublikowało pismo „Science”.",
+   "kategoria": "med",
+   "kraj": "ŚW",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116278%2Cczarna-plesn-daje-nadzieje-na-nowe-leki-uzyskano-ja-w-laboratorium.html",
+   "data": "2026-12-09T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": true,
    "rozszerzony": true
   },
   {
@@ -1714,58 +1805,6 @@
    "url": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/",
    "data": "2026-12-02T14:00:22+00:00",
    "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "e07ffd7247ea",
-   "tytul": "Mieszkańcy Giżycka wybrali w budżecie obywatelskim projekt oświetlenia ulicy Pionierskiej",
-   "lead": "W głosowaniu budżetu obywatelskiego w Giżycku mieszkańcy wybrali projekt, dzięki któremu ulica Pionierska zyska nowe oświetlenie i miejsce wypoczynku. Nowa instalacja ledowa ma rozświetlać ulicę jesienią i zimą.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Olsztyn",
-   "url": "https://radioolsztyn.pl/magiczna-pionierska-wygrala-glosowanie-w-gizycku-ulica-zyska-nowe-oswietlenie/01904110",
-   "data": "2026-12-02T12:44:49+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "6cb1e4983235",
-   "tytul": "Wolontariusze zbierają 850 tys. nasion, by odtworzyć las cyprysów łysych nad rzeką w Teksasie",
-   "lead": "W Teksasie, wzdłuż rzeki zniszczonej przez katastrofalną powódź, ruszyło szeroko zakrojone zalesianie. Wolontariusze starannie zbierają z rodzimych drzew 850 tysięcy nasion, z których ma wyrosnąć nowy las cyprysów łysych. Ekolodzy liczą, że te charakterystyczne drzewa pomogą odrodzić okolice mocno dotknięte podtopieniami. Dla lokalnych społeczności to szansa na nowy początek.",
-   "kategoria": "nature",
-   "kraj": "US",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
-   "data": "2026-12-02T12:30:49+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "4953a17b9095",
-   "tytul": "Projekt Fundacji Tłocznia z Zielonej Góry wygrał w Budżecie Obywatelskim i ożywi deptak",
-   "lead": "Fundacja Tłocznia będzie organizować wydarzenia kulturalne na zielonogórskim deptaku w Śródmieściu. Projekt zdobył 366 głosów w Budżecie Obywatelskim 2027 i znalazł się na liście zwycięskich zadań. W planach są koncerty, pokazy teatru ognia, spotkania autorskie i wystawy plenerowe. Szczegóły przedstawił w Radiu Zielona Góra Szymon Płóciennik z fundacji.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Zachód",
-   "url": "https://zachod.pl/1600062/fundacja-tlocznia-ozywi-zielonogorski-deptak-i-zadba-o-stare-winorosle/",
-   "data": "2026-12-02T09:11:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "ebd67dd1e548",
-   "tytul": "W gminie Pasłęk wykonano 133 zabiegi sterylizacji i kastracji wolno żyjących kotów",
-   "lead": "W gminie Pasłęk poddano sterylizacji i kastracji ponad 130 wolno żyjących kotów. Akcja ma ograniczyć liczbę bezdomnych zwierząt w regionie i jest realizowana w ramach projektu „Podaj łapę”. Jego celem jest dbanie o dobrostan zwierząt oraz przeciwdziałanie ich bezdomności. Władze samorządowe podkreślają, że to jedna z najskuteczniejszych metod zapobiegania niekontrolowanemu rozmnażaniu się zwierząt.",
-   "kategoria": "nature",
-   "kraj": "PL",
-   "zrodlo": "Radio Olsztyn",
-   "url": "https://radioolsztyn.pl/samorzad-walczy-z-bezdomnoscia-kotow-ponad-130-zabiegow-w-gminie-paslek/01904079",
-   "data": "2026-12-02T05:59:15+00:00",
-   "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
   }
