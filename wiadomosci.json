@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-17T00:12:06.521686+00:00",
+ "aktualizacja": "2026-12-17T05:59:07.129507+00:00",
  "wiesci": [
   {
    "id": "a82830f6607c",
@@ -11,6 +11,32 @@
    "url": "https://www.rdc.pl/aktualnosci/mazowsze/symulatory-samolotow-i-roboty-na-lekcjach-nagrodzono-innowacyjne-szkoly-na-mazowszu_JRjRU9gNX3xwq6T89YW9",
    "data": "2026-12-17T19:56:00+00:00",
    "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "8e4c0f6509c5",
+   "tytul": "Stowarzyszenie Zupełne Dobro zbiera pieniądze na wigilię dla potrzebujących w Rzeszowie",
+   "lead": "Rzeszowskie Stowarzyszenie Zupełne Dobro zbiera pieniądze na wigilię dla osób samotnych, ubogich i doświadczających bezdomności. Świąteczne spotkanie ma dać potrzebującym okazję do wspólnego posiłku i rozmowy przy wigilijnym stole. Zbiórka ma wspierać także ciepłe posiłki dla potrzebujących przez całą zimę.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Rzeszów",
+   "url": "https://radio.rzeszow.pl/383791/wigilia-dla-potrzebujacych-w-rzeszowie-stowarzyszenie-zupelne-dobro-prowadzi-zbiorke/",
+   "data": "2026-12-17T06:07:34+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "d577c7533bc5",
+   "tytul": "Liban i Sierra Leone obniżyły śmiertelność matek dzięki bezpłatnej opiece",
+   "lead": "Liban i Sierra Leone doprowadziły śmiertelność kobiet w ciąży i przy porodzie do historycznie najniższego poziomu. Oba kraje leżą na różnych kontynentach i mają bardzo odmienne systemy ochrony zdrowia, jednak łączy je to samo rozwiązanie. Kluczem jest opieka, za którą kobiety w ciąży nie muszą płacić same.",
+   "kategoria": "med",
+   "kraj": "ŚW",
+   "zrodlo": "The Optimist Daily",
+   "url": "https://www.optimistdaily.com/2026/12/lebanon-and-sierra-leone-show-how-free-care-cuts-maternal-mortality/",
+   "data": "2026-12-17T00:00:34+00:00",
+   "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
   },
