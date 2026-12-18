@@ -1,22 +1,22 @@
 {
- "czas": "2026-12-18T09:43:43.369034+00:00",
+ "czas": "2026-12-18T16:18:28.228486+00:00",
  "zrodla": {
-  "https://www.polsatnews.pl/rss/polska.xml": 50,
-  "https://www.polsatnews.pl/rss/swiat.xml": 50,
-  "https://www.polsatnews.pl/rss/technologie.xml": 50,
-  "https://www.polsatnews.pl/rss/czysta-polska.xml": 50,
+  "https://www.polsatnews.pl/rss/polska.xml": "BŁĄD",
+  "https://www.polsatnews.pl/rss/swiat.xml": "BŁĄD",
+  "https://www.polsatnews.pl/rss/technologie.xml": "BŁĄD",
+  "https://www.polsatnews.pl/rss/czysta-polska.xml": "BŁĄD",
   "https://naukawpolsce.pap.pl/all/rss.xml": 10,
   "https://www.rmf24.pl/feed": 50,
   "https://wydarzenia.interia.pl/feed": 50,
-  "https://radio.lublin.pl/feed/": "10 wpisów, po filtrze 0",
-  "https://radiogdansk.pl/feed": "10 wpisów, po filtrze 3",
-  "https://www.radiokielce.pl/feed": "10 wpisów, po filtrze 0",
+  "https://radio.lublin.pl/feed/": "10 wpisów, po filtrze 1",
+  "https://radiogdansk.pl/feed": "10 wpisów, po filtrze 1",
+  "https://www.radiokielce.pl/feed": "10 wpisów, po filtrze 3",
   "https://www.radio.rzeszow.pl/feed": "10 wpisów, po filtrze 2",
-  "https://www.radio.bialystok.pl/rss": "15 wpisów, po filtrze 3",
-  "https://radioolsztyn.pl/rss": "100 wpisów, po filtrze 31",
-  "https://www.radiolodz.pl/rss": "10 wpisów, po filtrze 1",
-  "https://zachod.pl/feed": "100 wpisów, po filtrze 29",
-  "https://www.rdc.pl/feed/": "10 wpisów, po filtrze 7",
+  "https://www.radio.bialystok.pl/rss": "15 wpisów, po filtrze 5",
+  "https://radioolsztyn.pl/rss": "100 wpisów, po filtrze 27",
+  "https://www.radiolodz.pl/rss": "10 wpisów, po filtrze 6",
+  "https://zachod.pl/feed": "100 wpisów, po filtrze 26",
+  "https://www.rdc.pl/feed/": "10 wpisów, po filtrze 6",
   "https://www.goodnewsnetwork.org/feed/": 50,
   "https://reasonstobecheerful.world/feed/": 10,
   "https://www.optimistdaily.com/feed/": 10,
@@ -24,13 +24,13 @@
   "https://www.theguardian.com/world/series/the-upside/rss": 20
  },
  "zajawki": {
-  "probowano": 5,
-  "z_artykulu": 2,
-  "z_rss": 3,
+  "probowano": 20,
+  "z_artykulu": 11,
+  "z_rss": 9,
   "bez_tekstu": 0,
-  "gotowe": 5
+  "gotowe": 20
  },
  "bledy": [],
- "dobrych_nowych": 5,
- "razem": 133
+ "dobrych_nowych": 20,
+ "razem": 144
 }
