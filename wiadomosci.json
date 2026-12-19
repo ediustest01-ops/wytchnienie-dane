@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-18T21:11:18.106824+00:00",
+ "aktualizacja": "2026-12-19T00:35:28.523588+00:00",
  "wiesci": [
   {
    "id": "a8bf940ecc35",
@@ -1779,32 +1779,6 @@
    "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/267654",
    "data": "2026-12-12T06:23:00+00:00",
    "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "35ac725bb6dd",
-   "tytul": "Krótkie epizody intensywnego ruchu w ciągu dnia wiążą się z niższym ryzykiem demencji",
-   "lead": "Badanie opublikowane w „British Journal of Sports Medicine” sugeruje, że krótkie, 1–2-minutowe epizody intensywnego wysiłku, wplecione w codzienne czynności, jak wchodzenie po schodach czy noszenie zakupów, mogą wiązać się z niższym ryzykiem demencji. Chińscy badacze analizowali dane ponad 103 tys. osób, które nie uprawiały zorganizowanych ćwiczeń. U uczestników z takimi zrywami ryzyko było niższe o 28–50 proc., w zależności od łącznego czasu aktywności. Autorzy podkreślają jednak, że to badanie obserwacyjne, więc nie dowodzi związku przyczynowego.",
-   "kategoria": "med",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116363%2Ckrotki-wysilek-moze-chronic-przed-demencja.html",
-   "data": "2026-12-12T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": true,
-   "rozszerzony": true
-  },
-  {
-   "id": "05718f9d0ef4",
-   "tytul": "Aplikacja After The Beep: nieznajomi nagrywają dla innych krzepiące wiadomości głosowe",
-   "lead": "Brytyjski twórca Ben Howdle nie mógł zasnąć, a przewijanie TikToka tylko pogarszało sprawę. Nagranie nieznajomego z Montany, które trafiło na jego ekran, pomogło mu się uspokoić i w końcu zasnąć. Ten moment zainspirował go do stworzenia After The Beep, bezpłatnej strony i aplikacji, na których każdy może nagrać krzepiącą wiadomość, a osoby zmagające się z lękiem, samotnością czy wypaleniem mogą ją odsłuchać. W chwili publikacji serwis zawierał 184 wiadomości, a przycisk „To pomogło” wciśnięto ponad 800 razy.",
-   "kategoria": "people",
-   "kraj": "GB",
-   "zrodlo": "Good Good Good",
-   "url": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
-   "data": "2026-12-11T22:04:00+00:00",
-   "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
   }
