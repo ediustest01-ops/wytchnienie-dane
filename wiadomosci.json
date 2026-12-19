@@ -1,6 +1,19 @@
 {
- "aktualizacja": "2026-12-19T18:29:25.423637+00:00",
+ "aktualizacja": "2026-12-19T22:14:03.382434+00:00",
  "wiesci": [
+  {
+   "id": "7d90267170d4",
+   "tytul": "Test słuchu może wcześnie wskazywać nowotwory i inne poważne choroby",
+   "lead": "Według nowych badań test słuchu może pomóc w wykrywaniu groźnych chorób, w tym nowotworów, zanim pojawią się inne objawy. Amerykański inżynier, który opracował ten system, twierdzi, że nadwrażliwość na dźwięki może być wczesnym sygnałem kilku schorzeń, m.in. guzów mózgu i nieregularnego rytmu serca. Z podanego fragmentu nie wynika jeszcze, jak dokładnie działa ta metoda.",
+   "kategoria": "med",
+   "kraj": "US",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
+   "data": "2026-12-19T21:24:54+00:00",
+   "przetlumaczone": true,
+   "wstepne": true,
+   "rozszerzony": true
+  },
   {
    "id": "39512d35880d",
    "tytul": "Ponad 200 seniorów spotkało się przy wigilijnym stole z Małymi Braćmi Ubogich",
@@ -88,19 +101,6 @@
    "zrodlo": "Radio Zachód",
    "url": "https://zachod.pl/1609121/17-latek-uratowal-kobiete-dryfujaca-w-warcie/",
    "data": "2026-12-19T11:20:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "fc2df5f15611",
-   "tytul": "Świąteczne traktory wracają do Elbląga. Impreza zbiera pieniądze dla siedmioletniego Sebastiana",
-   "lead": "Dziś po południu przystrojone traktory przejadą ulicami Elbląga, bo świąteczny przejazd znów wraca do miasta. Wydarzenie zakończy się na placu Jagiellończyka, gdzie czeka wigilijny barszcz i pierogi, a także sianko i jemioła. To impreza charytatywna, której cel zmienia się co roku. W tym roku zebrane pieniądze mają pomóc siedmioletniemu Sebastianowi.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Olsztyn",
-   "url": "https://radioolsztyn.pl/swiateczne-traktory-wracaja-do-elblaga/01906921",
-   "data": "2026-12-19T11:12:07+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
@@ -1869,45 +1869,6 @@
    "zrodlo": "Nauka w Polsce",
    "url": "https://scienceinpoland.pap.pl/aktualnosci/news%2C116373%2Cpomorskie-naczynie-sprzed-3-tys-lat-niczym-ptasi-zaprzeg.html",
    "data": "2026-12-13T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "1e84048d4eed",
-   "tytul": "Szlachetna Paczka w Białej Podlaskiej: dary trafią do 30 rodzin",
-   "lead": "W Szkole Podstawowej nr 2 w Białej Podlaskiej odbył się finał akcji Szlachetna Paczka. Zgromadzone dary trafią do 30 najbardziej potrzebujących rodzin z miasta i okolic. Wolontariusze wraz z darczyńcami mają je dostarczyć do jutra, 13 grudnia. Organizatorzy wysoko oceniają przebieg akcji.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Lublin",
-   "url": "https://radio.lublin.pl/2026/12/szlachetna-paczka-w-bialej-podlaskiej-pomoc-trafi-do-30-rodzin/",
-   "data": "2026-12-12T19:57:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "26dfaa47fba1",
-   "tytul": "Populacje słodkowodnych ryb w angielskich rzekach wzrosły w ciągu ostatnich dwóch dekad",
-   "lead": "Nowe badanie prowadzone przez naukowców z Queen Mary University of London pokazuje, że populacje słodkowodnych ryb w angielskich rzekach wzrosły w ciągu ostatnich dwóch dekad. Mimo utrzymujących się obaw o zanieczyszczenie wód badacze odnotowali też, że liczba gatunków ryb od 2000 roku również się zwiększyła.",
-   "kategoria": "nature",
-   "kraj": "GB",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
-   "data": "2026-12-12T19:00:25+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "29936017f338",
-   "tytul": "Nagrody Podlaskiego Instytutu Kultury: animatorami roku zostali trzej laureaci",
-   "lead": "Podczas gali w Operze i Filharmonii Podlaskiej w Białymstoku ogłoszono laureatów tegorocznych nagród WyTwórcy Kultury Podlaskiego Instytutu Kultury. Animatorami roku zostali Przemysław Waczyński, Marta Gredel-Iwaniuk i Justyna Porzezińska. Trzy inicjatywy roku to 40. Dni Sztuki Współczesnej w Białostockim Ośrodku Kultury, projekt „Kultura na walizkach” z Suchowoli oraz wystawa PRL i Spartakiada ze Szczuczyna. W kategorii instytucji wyróżniono Dom Kultury w Łapach oraz gminne ośrodki w Krypnie i Goniądzu, a tytuł WyTwórca roku otrzymał Sokólski Ośrodek Kultury.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Białystok",
-   "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/267669",
-   "data": "2026-12-12T19:00:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
