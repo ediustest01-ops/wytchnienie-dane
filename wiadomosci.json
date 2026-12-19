@@ -1,6 +1,45 @@
 {
- "aktualizacja": "2026-12-19T00:35:28.523588+00:00",
+ "aktualizacja": "2026-12-19T06:20:55.505912+00:00",
  "wiesci": [
+  {
+   "id": "102e83ee17ba",
+   "tytul": "Lasy pochłaniają więcej dwutlenku węgla, niż dotąd sądzono",
+   "lead": "Naukowcy z Oregon State University przeanalizowali słoje drzew z 144 gatunków. Wynika z nich, że w latach 1901–2014 lasy na świecie zwiększyły tempo fotosyntezy o 25 proc., czyli bardziej, niż przewidywały modele klimatyczne. Ponad 60 proc. wzrostu efektywności wykorzystania wody przez drzewa wynika właśnie z tego przyspieszenia. Autorzy wskazują, że to ważny argument za ochroną i odbudową lasów.",
+   "kategoria": "nature",
+   "kraj": "ŚW",
+   "zrodlo": "RMF24",
+   "url": "https://www.rmf24.pl/fakty/nauka/news-lasy-pochlaniaja-wiecej-dwutlenku-wegla-niz-myslelismy,nIdn,1031014",
+   "data": "2026-12-19T05:40:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "17991c2c3106",
+   "tytul": "Na Uniwersytecie Rzeszowskim wręczono nagrody Laur Studenta 2026, wyróżniono wykładowców",
+   "lead": "Podczas gali Laur Studenta 2026 na Uniwersytecie Rzeszowskim wyróżniono wykładowców, którzy wspierają studentów poza przekazywaniem wiedzy. W kategorii Przyjaciel Studenta wybrano po jednym kandydacie z każdego wydziału.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Rzeszów",
+   "url": "https://radio.rzeszow.pl/384510/gala-laur-studenta-2026-na-uniwersytecie-rzeszowskim-poznalismy-laureatow/",
+   "data": "2026-12-19T05:33:26+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "68d805c6e6c1",
+   "tytul": "Archeolodzy odkryli jedne z najstarszych śladów człowieka w Europie Środkowej",
+   "lead": "W Drabach na Wyżynie Wieluńskiej w województwie łódzkim archeolodzy z Uniwersytetu Wrocławskiego znaleźli kamienne narzędzia sprzed nawet 500 tysięcy lat. To jedne z najstarszych śladów człowieka w tej części Europy, a ich miejsce w jaskini zachowało się wyjątkowo dobrze. Badania prowadził zespół prof. Andrzeja Wiśniewskiego w latach 2023–2025. Według archeologów narzędzia służyły raczej do krojenia, a dokładniejsze analizy mikroskopowe zaplanowano na początek 2027 roku.",
+   "kategoria": "sci",
+   "kraj": "PL",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116497%2Clodzkie-archeolodzy-odkryli-jedne-z-najstarszych-sladow-czlowieka-w-europie",
+   "data": "2026-12-19T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "a8bf940ecc35",
    "tytul": "Pies Gibson z nowotworem kości dostał trzy miesiące życia; siedem lat później jest wolny od choroby",
