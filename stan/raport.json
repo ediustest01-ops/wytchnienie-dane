@@ -1,5 +1,5 @@
 {
- "czas": "2026-12-20T01:04:50.068656+00:00",
+ "czas": "2026-12-20T06:28:12.182623+00:00",
  "zrodla": {
   "https://www.polsatnews.pl/rss/polska.xml": 50,
   "https://www.polsatnews.pl/rss/swiat.xml": 50,
@@ -32,5 +32,5 @@
  },
  "bledy": [],
  "dobrych_nowych": 0,
- "razem": 143
+ "razem": 142
 }
