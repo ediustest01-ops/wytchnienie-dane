@@ -1,6 +1,19 @@
 {
- "aktualizacja": "2026-12-20T18:29:57.850228+00:00",
+ "aktualizacja": "2026-12-20T22:28:37.840678+00:00",
  "wiesci": [
+  {
+   "id": "7655fee98963",
+   "tytul": "Wigilia na krośnieńskim Rynku. Mieszkańcy spotkali się przy wspólnym stole",
+   "lead": "W sercu Krosna, na krośnieńskim Rynku, odbyła się miejska wigilia, na którą przyszli mieszkańcy, by spotkać się przed świętami. Potrawy przygotowali miejscowi restauratorzy, a strażacy z Ochotniczych Straży Pożarnych częstowali zebranych grochówką. Wieczór uświetniły występy Studia Piosenki Metro Krosno oraz Karoliny Smolińskiej.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Rzeszów",
+   "url": "https://radio.rzeszow.pl/384904/krosno-przy-wspolnym-wigilijnym-stole-swiateczne-spotkanie-na-rynku/",
+   "data": "2026-12-20T18:53:59+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "96901497a0de",
    "tytul": "Mikołaj przekazał prezenty dzieciom w szpitalu w Słupsku ze strażackiej drabiny",
@@ -610,19 +623,6 @@
    "data": "2026-12-18T11:00:00+00:00",
    "przetlumaczone": false,
    "wstepne": true,
-   "rozszerzony": true
-  },
-  {
-   "id": "5a32bb55608b",
-   "tytul": "Białystok wymienia sztuczne choinki na żywe drzewka w doniczkach",
-   "lead": "Mieszkańcy Białegostoku po raz siódmy mogą zamienić starą sztuczną choinkę lub drobny zużyty sprzęt elektroniczny na naturalne drzewko. Miasto przygotowało 200 drzewek w doniczkach: 100 świerków pospolitych i 100 jodeł kaukaskich. Wymieniana sztuczna choinka nie może być wyższa niż 60 cm. Akcja promuje ekologiczne ozdoby, a wydawanie drzewek rozpocznie się w sobotę o godz. 10:00 na placu przed białostocką katedrą.",
-   "kategoria": "nature",
-   "kraj": "PL",
-   "zrodlo": "Radio Białystok",
-   "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/267843",
-   "data": "2026-12-18T09:48:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
    "rozszerzony": true
   },
   {
@@ -1830,32 +1830,6 @@
    "zrodlo": "Nauka w Polsce",
    "url": "https://naukawpolsce.pl/aktualnosci/news%2C116395%2Cnaukowiec-rzeki-polskich-karpat-probuja-sie-odradzac-ale-blokuje-je",
    "data": "2026-12-14T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "3c1ffa876278",
-   "tytul": "Dilip Kulkarni jako pierwszy wygrał główną nagrodę w indyjskich „Milionerach”",
-   "lead": "Dilip Kulkarni został pierwszą osobą w historii indyjskiej wersji „Milionerów”, która wygrała główną nagrodę. Zapowiedział, że część pieniędzy przeznaczy na wsparcie edukacji moralnej w szkołach i na uczelniach. Część sumy ma też trafić do rolników w Maharasztrze, którzy ucierpieli z powodu suszy.",
-   "kategoria": "people",
-   "kraj": "IN",
-   "zrodlo": "Interia",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-padlo-pytanie-o-mala-polske-w-indiach-60-latek-zgarnal-fortu,nId,23587446",
-   "data": "2026-12-13T21:57:33+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "2fdf3a7d9005",
-   "tytul": "Finał Szlachetnej Paczki: wszystkie 21 715 potrzebujących rodzin znalazło darczyńców",
-   "lead": "Wszystkie 21 715 rodzin włączonych do akcji Szlachetna Paczka ma już swoich darczyńców, więc w tym roku każda z nich otrzyma wsparcie. Wcześniej wolontariusze odwiedzili te domy, wysłuchali historii mieszkańców i ocenili ich potrzeby, a w wielu miejscach zobaczyli prowizoryczne rozwiązania, takie jak parapet zamiast lodówki. W zeszłorocznej edycji pomoc otrzymało niemal 20 tys. rodzin, a wartość wsparcia przekroczyła 84 mln zł. Organizatorzy zachęcają do wpłat na przygotowanie przyszłorocznego „weekendu cudów”.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "RMF24",
-   "url": "https://www.rmf24.pl/fakty/polska/news-final-szlachetnej-paczki-wszystkie-21-715-potrzebujacych-rod,nIdn,1030133",
-   "data": "2026-12-13T20:17:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
