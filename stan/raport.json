@@ -1,10 +1,10 @@
 {
- "czas": "2026-12-20T22:28:37.840678+00:00",
+ "czas": "2026-12-21T02:13:51.814099+00:00",
  "zrodla": {
-  "https://www.polsatnews.pl/rss/polska.xml": 50,
-  "https://www.polsatnews.pl/rss/swiat.xml": 50,
-  "https://www.polsatnews.pl/rss/technologie.xml": 50,
-  "https://www.polsatnews.pl/rss/czysta-polska.xml": 50,
+  "https://www.polsatnews.pl/rss/polska.xml": "BŁĄD",
+  "https://www.polsatnews.pl/rss/swiat.xml": "BŁĄD",
+  "https://www.polsatnews.pl/rss/technologie.xml": "BŁĄD",
+  "https://www.polsatnews.pl/rss/czysta-polska.xml": "BŁĄD",
   "https://naukawpolsce.pap.pl/all/rss.xml": 10,
   "https://www.rmf24.pl/feed": 50,
   "https://wydarzenia.interia.pl/feed": 50,
@@ -24,13 +24,13 @@
   "https://www.theguardian.com/world/series/the-upside/rss": 20
  },
  "zajawki": {
-  "probowano": 1,
+  "probowano": 0,
   "z_artykulu": 0,
-  "z_rss": 1,
+  "z_rss": 0,
   "bez_tekstu": 0,
-  "gotowe": 1
+  "gotowe": 0
  },
  "bledy": [],
- "dobrych_nowych": 1,
- "razem": 141
+ "dobrych_nowych": 0,
+ "razem": 138
 }

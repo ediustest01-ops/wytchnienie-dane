@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-20T22:28:37.840678+00:00",
+ "aktualizacja": "2026-12-21T02:13:51.814099+00:00",
  "wiesci": [
   {
    "id": "7655fee98963",
@@ -1791,45 +1791,6 @@
    "zrodlo": "Radio Zachód",
    "url": "https://zachod.pl/1606221/bioroznorodnosc-w-pszczewie/",
    "data": "2026-12-14T06:48:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "10f961f7ca22",
-   "tytul": "Polak po raz siódmy wyróżniony przez NASA za zdjęcie nieba",
-   "lead": "Zdjęcie „Geminidy nad teleskopami MAGIC” Marcina Rosadzińskiego zostało wyróżnione przez NASA jako Astronomy Picture of the Day. To siódme takie wyróżnienie dla polskiego fotografa, w tym roku trzecie. Kadr pokazuje meteory z roju Geminidów nad Obserwatorium Roque de los Muchachos na La Palmie, a także łuk Drogi Mlecznej, Mgławicę Oriona i światło zodiakalne. Panorama 360 stopni powstała z 43 ujęć, a meteory zebrano podczas pięciu nocy, z około 3000 pojedynczych ekspozycji. Podróż na wyspę, która miała trwać około 10 godzin, zajęła 25,5 godziny, bo autor czekał na ustąpienie mgły i dotarł w czasie sztormu.",
-   "kategoria": "sky",
-   "kraj": "PL",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116420%2Cpolak-po-raz-siodmy-wyrozniony-przez-nasa-za-zdjecie-nieba.html",
-   "data": "2026-12-14T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "dbb064952f91",
-   "tytul": "Współpraca ludzi z AI daje najlepszą równowagę kreatywności i różnorodności w pisaniu opowiadań",
-   "lead": "Badacze z Cornell University sprawdzili, jak ludzie i sztuczna inteligencja tworzą opowiadania, w eksperymencie z udziałem 879 osób oraz agentów AI opartych na GPT-4o. Wyniki opublikowano w „Proceedings of the National Academy of Sciences”. Historie pisane przez AI oceniono jako bardziej kreatywne niż ludzkie, ale te tworzone wyłącznie przez maszyny były mniej zróżnicowane. Najlepszą równowagę dawała współpraca człowieka z AI, a połączenie dwóch różnych modeli również zwiększało różnorodność. Jak podsumował dr Nori Jacoby, ludzie i AI mogą razem osiągnąć więcej, niż każde z nich osobno.",
-   "kategoria": "sci",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116410%2Cludzie-i-sztuczna-inteligencja-wspolnie-tworza-bardziej-kreatywne-i",
-   "data": "2026-12-14T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "45241eef0de4",
-   "tytul": "Naukowiec: rzeki polskich Karpat próbują się odradzać, ale przeszkodą jest ich przeszłość",
-   "lead": "Dr hab. Karol Witkowski z Instytutu Geografii i Przestrzennego Zagospodarowania PAN przeanalizował przekształcenia siedmiu głównych karpackich rzek w Polsce w latach 1864–2019. Łączna powierzchnia ich koryt zmniejszyła się niemal trzykrotnie, z 208,7 do 70,4 km kw. Badacz wskazuje, że przełomem była regulacja związana z planowanym, ale niezrealizowanym Kanałem Galicyjskim, a jej skutkiem są m.in. wąskie koryta i obniżające się dna, miejscami nawet o 4 metry. Choć rzeki próbują się odradzać, utrudniają to dawne przekształcenia, a podczas wezbrań podmywane są mosty.",
-   "kategoria": "nature",
-   "kraj": "PL",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116395%2Cnaukowiec-rzeki-polskich-karpat-probuja-sie-odradzac-ale-blokuje-je",
-   "data": "2026-12-14T00:00:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
