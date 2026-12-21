@@ -1,6 +1,32 @@
 {
- "aktualizacja": "2026-12-21T02:13:51.814099+00:00",
+ "aktualizacja": "2026-12-21T09:06:22.640786+00:00",
  "wiesci": [
+  {
+   "id": "0ef6a5dde3b3",
+   "tytul": "Bogota odzyskuje ulice dzięki malowaniu i zieleni. Skrzyżowanie w San Felipe stało się bezpieczniejsze",
+   "lead": "Johanna Morales wspomina skrzyżowanie ulic Calle 75 i Carrera 22 w bogotańskiej dzielnicy San Felipe jako koszmar dla pieszych. Brawurowa jazda i zbyt łagodne ograniczenia prędkości sprawiały, że przejście przez jezdnię graniczyło z cudem. Według niej ruch jest dziś bardziej uważny wobec pieszych, choć tekst opisuje tę zmianę ogólnie, bez szczegółów.",
+   "kategoria": "nature",
+   "kraj": "CO",
+   "zrodlo": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+   "data": "2026-12-21T08:00:20+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "5c0b0a9d9149",
+   "tytul": "Polscy lekarze w Afryce wykonują skomplikowane zabiegi w trudnych warunkach",
+   "lead": "Prof. Ewa Barcz, wiceprezes Polskiego Towarzystwa Ginekologów i Położników, od czterech lat jeździ do Afryki jako lekarz-chirurg. Opowiedziała RMF FM o szpitalu w Bangi, stolicy Republiki Środkowoafrykańskiej, położonym w lesie, gdzie operacje odbywają się przy otwartych oknach, wśród much i wilgoci. Miejscowych specjalistów jest niewielu, dlatego polskie zespoły przywożą sprzęt medyczny, a pacjentki przyjeżdżają często z odległości nawet 50 kilometrów. Lekarka zauważa, że kobiety przyjmują pomoc bez emocji, a emocje pojawiają się dopiero przy wyjeździe, gdy wiadomo, że nic więcej nie da się zrobić.",
+   "kategoria": "med",
+   "kraj": "PL",
+   "zrodlo": "RMF24",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-polscy-lekarze-w-afryce-wykonujemy-zabiegi-na-granicy-zycia-,nIdn,1031195",
+   "data": "2026-12-21T07:24:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "7655fee98963",
    "tytul": "Wigilia na krośnieńskim Rynku. Mieszkańcy spotkali się przy wspólnym stole",
@@ -1289,19 +1315,6 @@
    "rozszerzony": true
   },
   {
-   "id": "9d7abfa67a6d",
-   "tytul": "Wigilia Jana Kościuszki na Rynku Głównym w Krakowie obchodzi 30-lecie",
-   "lead": "Wigilia Jana Kościuszki w Krakowie obchodzi w tym roku jubileusz 30 lat. Tuż przed Bożym Narodzeniem Rynek Główny staje się miejscem wsparcia dla osób w trudnej sytuacji życiowej. W niedzielę, 20 grudnia o godz. 11.00, na stołach pojawią się tradycyjne potrawy, m.in. barszcz, pierogi i bigos, a każdy otrzyma paczkę z produktami spożywczymi. Na miejscu będzie też punkt bezpłatnych badań USG i EKG oraz porad lekarskich. Honorowy patronat nad jubileuszową edycją objął prezydent Krakowa, Łukasz Gibała.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "RMF24",
-   "url": "https://www.rmf24.pl/regiony/krakow/news-najslynniejsza-wigilia-dla-potrzebujacych-w-polsce-krakow-sw,nIdn,1030571",
-   "data": "2026-12-16T11:01:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
    "id": "e82710daddb3",
    "tytul": "W Zielonej Górze można oddać krew i odebrać świąteczną choinkę od leśników",
    "lead": "W zielonogórskim Regionalnym Centrum Krwiodawstwa i Krwiolecznictwa trwa szósta edycja akcji łączącej oddawanie krwi z przedświątecznym prezentem. Pełnoletni mieszkańcy, którzy oddadzą krew, otrzymają świeży świerk ufundowany przez leśników z Nadleśnictwa Przytok oraz Regionalnej Dyrekcji Lasów Państwowych.",
@@ -1765,32 +1778,6 @@
    "zrodlo": "Radio Zachód",
    "url": "https://zachod.pl/1606654/zielonogorskie-schronisko-dla-zwierzat-z-planami-na-2027-rok-powstana-pomieszczenia-dla-chorych-psow-i-ekrany-akustyczne/",
    "data": "2026-12-14T12:53:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "1e9a527b9bba",
-   "tytul": "Elbląg przygotowuje Wigilię dla samotnych. Spotkania odbędą się 24 grudnia",
-   "lead": "W Elblągu ruszyły przygotowania do spotkań „Wigilia bez Samotności”, skierowanych do osób, które 24 grudnia wieczorem nie mają z kim usiąść do stołu. O inicjatywie opowiadała koordynatorka Daria Rudnik w Porannych Pytaniach elbląskiej redakcji Radia Olsztyn. Z jej słów wynika, że przy wigilijnym stole mogą zasiąść ludzie w każdym wieku, od najmłodszych po seniorów.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Olsztyn",
-   "url": "https://radioolsztyn.pl/elblag-szykuje-sie-do-wigilii-dla-samotnych/01906078",
-   "data": "2026-12-14T07:35:38+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "bbe00a5f0189",
-   "tytul": "Gmina Pszczew dostała dofinansowanie na centrum ochrony bioróżnorodności",
-   "lead": "Gmina Pszczew otrzymała dofinansowanie na utworzenie centrum ochrony bioróżnorodności. Inwestycja powstanie przy placu Zamielno w Pszczewie, w rejonie istniejącego terenu zielonego, placu zabaw i stawu. Jak tłumaczy wójt Krystian Grabowski, ma to być przyjazna przyrodzie przestrzeń do spacerów, obserwacji natury i edukacji ekologicznej.",
-   "kategoria": "nature",
-   "kraj": "PL",
-   "zrodlo": "Radio Zachód",
-   "url": "https://zachod.pl/1606221/bioroznorodnosc-w-pszczewie/",
-   "data": "2026-12-14T06:48:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
