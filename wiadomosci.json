@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-22T01:30:13.624250+00:00",
+ "aktualizacja": "2026-12-22T09:00:23.606176+00:00",
  "wiesci": [
   {
    "id": "c230ffb5cf1d",
@@ -12,6 +12,71 @@
    "data": "2026-12-22T20:48:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "2e76233cd1fd",
+   "tytul": "Polski Czerwony Krzyż w Lublinie organizuje świąteczne spotkanie dla samotnych i potrzebujących",
+   "lead": "Polski Czerwony Krzyż w Lublinie organizuje przedświąteczne spotkanie przy wspólnym stole. Wydarzenie jest skierowane przede wszystkim do seniorów, osób samotnych i potrzebujących wsparcia. Jak mówi dyrektor Lubelskiego Oddziału Okręgowego PCK Maciej Budka, najważniejsza będzie możliwość wspólnego spędzenia czasu i posiłku.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Lublin",
+   "url": "https://radio.lublin.pl/2026/12/gwiazdka-z-pck-swiateczne-spotkanie-dla-samotnych-i-potrzebujacych/",
+   "data": "2026-12-22T08:33:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "a4934c364a68",
+   "tytul": "W Warszawie odbędzie się Wigilia dla samotnych i potrzebujących. Bez zapisów i zaproszeń",
+   "lead": "W kompleksie EXPO XXI na Woli w Warszawie odbędzie się wigilijna wieczerza dla osób samotnych, seniorów i osób w kryzysie. Nie trzeba zapisywać się wcześniej ani przedstawiać dokumentów. Goście otrzymają tradycyjne potrawy, podzielą się opłatkiem i wspólnie pokolędują. Drzwi zostaną otwarte o 14:00, a oficjalne rozpoczęcie o 15:00. Organizatorzy spodziewają się ponad 1500 osób, a wolontariusze mogą dołączyć do przygotowań 23 i 24 grudnia.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio dla Ciebie",
+   "url": "https://www.rdc.pl/aktualnosci/warszawa/ogromna-wigilia-w-warszawie-moze-wziac-w-niej-udzial-kazdy_4IQFGRK3Wdglv8e3WVmQ",
+   "data": "2026-12-22T08:06:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "31f2f7b789d5",
+   "tytul": "Praca magisterska z fizyki z Uniwersytetu Jana Kochanowskiego nagrodzona jako najlepsza w 2026 roku",
+   "lead": "Polskie Towarzystwo Fizyczne przyznało główną nagrodę za najlepszą pracę magisterską z nauk fizycznych w 2026 roku Krzysztofowi Kyziołowi, absolwentowi Uniwersytetu Jana Kochanowskiego. Jego praca dotyczyła mechaniki kwantowej i poszukiwania odstępstw od prawa rozpadu promieniotwórczego, w tym efektu Zeno, czyli spowolnienia tempa rozpadu. Autor wskazuje, że takie badania mogą w przyszłości pomóc w informatyce kwantowej i medycynie, na przykład przy szacowaniu dawek promieniowania w terapii. Obecnie Krzysztof Kyzioł jest studentem Szkoły Doktorskiej UJK.",
+   "kategoria": "sci",
+   "kraj": "PL",
+   "zrodlo": "Radio Kielce",
+   "url": "https://radiokielce.pl/1466959/nasz-fizyk-z-nagroda-za-najlepsza-prace-roku/",
+   "data": "2026-12-22T06:37:45+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "02522d6b4e51",
+   "tytul": "Firma z Halifax opracowuje opakowanie na żywność z wodorostów, które rozkłada się w domowym kompostowniku",
+   "lead": "Firma Alaagi z Halifax w Nowej Szkocji opracowała opakowanie na żywność wykonane z wodorostów. Materiał rozkłada się w przydomowym kompostowniku. Według tekstu opakowanie może trafić na kanadyjskie półki sklepowe już w marcu.",
+   "kategoria": "nature",
+   "kraj": "CA",
+   "zrodlo": "The Optimist Daily",
+   "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+   "data": "2026-12-22T00:00:31+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "07762072c907",
+   "tytul": "Polscy naukowcy opracowali sposób, by fale wodne omijały przeszkodę bez odbić",
+   "lead": "Zespół z Politechniki Warszawskiej, kierowany przez dr. Tomasza Bobińskiego, opracował pasywny system, w którym wnęki w ścianach kanału sprawiają, że fale wodne przechodzą obok przeszkody niemal bez odbić. W eksperymentach energia fali odbitej spadła co najmniej 100-krotnie, a w najlepszym przypadku około 5000-krotnie. Obliczenia wykazały też co najmniej 50-krotne zmniejszenie średniej siły działającej na przeszkodę. Doktorantka Daria Żyła-Jabłońska, współautorka badań, otrzymała za tę publikację nagrodę JFM Emerging Scholar Best Paper Prize.",
+   "kategoria": "sci",
+   "kraj": "PL",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://scienceinpoland.pap.pl/aktualnosci/news%2C116463%2Cjak-fale-wodne-moga-mijac-przeszkode-bez-odbic-polski-sposob-na-peleryne",
+   "data": "2026-12-22T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": true,
    "rozszerzony": true
   },
   {
@@ -1753,45 +1818,6 @@
    "url": "https://radiokielce.pl/1465546/uczniowie-z-kieleckiego-zdz-wspieraja-stacjonarne-hospicjum/",
    "data": "2026-12-15T11:45:03+00:00",
    "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "5e022e44957e",
-   "tytul": "Odkryto oryginalną komorę grobową faraona Sahure; wcześniej błędnie uznawano za nią przedsionek piramidy",
-   "lead": "Egipsko-niemiecki zespół pod kierunkiem Mohameda Ismaila Khaleda z Uniwersytetu w Würzburgu odkrył w Abusir, niedaleko Kairu, oryginalną komorę grobową faraona Sahure, drugiego władcy V dynastii. Dotąd za miejsce pochówku uznawano przedsionek piramidy, co wynikało z pomyłki brytyjskiego inżyniera Johna Shae Perringa z 1837 roku. Komora o powierzchni 32 metrów kwadratowych znajdowała się pod pięciometrową warstwą gruzu i zachowała fragmenty bazaltowego sarkofagu, ścian i posadzki. Została jednak splądrowana już w starożytności. Odkrycie pozwala na nowo przeanalizować architekturę piramidy.",
-   "kategoria": "sci",
-   "kraj": "EG",
-   "zrodlo": "RMF24",
-   "url": "https://www.rmf24.pl/fakty/nauka/news-odkryto-oryginalna-komore-grobowa-faraona-sahure-przez-190-l,nIdn,1030342",
-   "data": "2026-12-15T08:14:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "d92203ccd0a5",
-   "tytul": "W Gminnej Bibliotece w Bogdańcu rozmawiano o korzeniach i pamięci kresowian",
-   "lead": "14 grudnia w Gminnej Bibliotece Publicznej w Bogdańcu odbyło się spotkanie o powrocie do korzeni, pamięci o przodkach i dbaniu o dziedzictwo kresowe. Uczestnicy rozmawiali o tożsamości oraz o losach pionierów przesiedlonych po II wojnie światowej z dawnych Kresów Wschodnich II Rzeczypospolitej.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Zachód",
-   "url": "https://zachod.pl/1606574/rusza-miedzypokoleniowy-projekt-edukacyjny-o-korzeniach-kresowian/",
-   "data": "2026-12-15T08:03:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "5caa55f5f0aa",
-   "tytul": "Zużyty olej kuchenny może zostać przetworzony na mydło",
-   "lead": "Tekst wspomina o katastrofie kolejowej w Lac-Mégantic w Quebecu w 2013 roku, w której zginęło 47 osób, a olej wylał się do miasta i wód. Opisuje też Nivatha Balendra, wówczas 17-letnią licealistkę z Montrealu, ale urywa się w chwili, gdy zaczyna mówić o jej działaniach.",
-   "kategoria": "nature",
-   "kraj": "ŚW",
-   "zrodlo": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
-   "data": "2026-12-15T08:00:47+00:00",
-   "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
   }
