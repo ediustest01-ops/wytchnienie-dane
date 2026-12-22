@@ -1,6 +1,32 @@
 {
- "aktualizacja": "2026-12-21T19:05:03.013096+00:00",
+ "aktualizacja": "2026-12-22T01:30:13.624250+00:00",
  "wiesci": [
+  {
+   "id": "c230ffb5cf1d",
+   "tytul": "Pierwsza w Polsce operacja z użyciem robota da Vinci Single Port przeprowadzona w Warszawie",
+   "lead": "W piątek, 18 grudnia, w Warszawie przeprowadzono pierwszy w Polsce zabieg z wykorzystaniem robota da Vinci Single Port. Operację ginekologiczną wykonał płk dr n. med. Jacek Doniec, kierownik Centrum Chirurgii Robotycznej WIM-PIB i pierwszy certyfikowany operator tego systemu w kraju. Kamera 3D i elastyczne narzędzia są wprowadzane przez jedno, ok. dwucentymetrowe nacięcie, zwykle przy pępku, co ogranicza uraz, ból i pozostawia niemal niewidoczną bliznę. Przy niektórych zabiegach pacjent może wrócić do domu już następnego dnia po operacji.",
+   "kategoria": "med",
+   "kraj": "PL",
+   "zrodlo": "Radio dla Ciebie",
+   "url": "https://www.rdc.pl/aktualnosci/warszawa/to-byla-pierwsza-taka-operacja-w-polsce-odbyla-sie-w-warszawskim-szpitalu_XU2i2p4NyMDrcl9zRk6G",
+   "data": "2026-12-22T20:48:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "a173b3fa81b6",
+   "tytul": "Sąsiedzki obiad na ulicy na Manhattanie zgromadził 500 osób. Inicjatywa działa już w ponad 30 miastach",
+   "lead": "W 2022 roku, w czasie pandemii, Maryam Banikarim i Andrew Lerner zauważyli, że prawie nie znają swoich sąsiadów w Chelsea na Manhattanie. Zorganizowali wspólny posiłek na ulicy, do którego przyszło 500 osób. Wydarzenie, nazwane „The Longest Table”, stało się stałą inicjatywą prowadzoną przez wolontariacką organizację NYCNext i rozprzestrzeniło się już na ponad 30 miast, gdzie stanęło 210 stołów. Według badań Barnard College, prowadzonych wśród uczestników w Chelsea, 89% osób poznało kogoś nowego, a 83% czuło się mniej osamotnionych.",
+   "kategoria": "people",
+   "kraj": "US",
+   "zrodlo": "Good Good Good",
+   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+   "data": "2026-12-21T20:32:00+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "a78612d90087",
    "tytul": "W Radomiu powstanie mural upamiętniający legendy miejscowego klubu Radomiak",
@@ -15,6 +41,19 @@
    "rozszerzony": true
   },
   {
+   "id": "02b545f26d8d",
+   "tytul": "Miasto w Ohio ulokowało pływającą farmę solarną o mocy 2 MW na zbiorniku stacji uzdatniania wody",
+   "lead": "Miasto w stanie Ohio zainstalowało na zbiorniku stacji uzdatniania wody pływającą instalację fotowoltaiczną o mocy 2 MW. Taka sama produkcja energii wymagałaby w tradycyjnej farmie dwukrotnie większego terenu, dzięki czemu miasto zaoszczędziło 3,5 akra ziemi pod inne inwestycje. Rozwiązanie pozwala ograniczyć koszty energii zakładu wodociągowego.",
+   "kategoria": "sky",
+   "kraj": "US",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+   "data": "2026-12-21T19:30:28+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
    "id": "884097115acd",
    "tytul": "W centrum Dubienki stanął pomnik Tadeusza Kościuszki na koniu",
    "lead": "Po ponad pięćdziesięciu latach od powstania projektu w centrum Dubienki stanął pomnik Tadeusza Kościuszki na koniu. Koncepcję monumentu opracował prof. Marian Konieczny, znany polski rzeźbiarz, autor wielu dużych pomników. Pomnik ma upamiętniać nie tylko samego Kościuszkę, ale także polskich żołnierzy.",
@@ -23,6 +62,19 @@
    "zrodlo": "Radio Lublin",
    "url": "https://radio.lublin.pl/2026/12/kosciuszko-wrocil-do-dubienki-wyjatkowy-pomnik-stanal-w-centrum-miejscowosci/",
    "data": "2026-12-21T18:37:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "964afacc78d2",
+   "tytul": "Mieszkańcy gminy Tuchomie zebrali rekordowe 21 litrów krwi podczas zbiórki „Choinka dla Życia”",
+   "lead": "Mieszkańcy gminy Tuchomie i okolic oddali krew podczas świątecznej zbiórki „Choinka dla Życia”, która odbyła się w ostatnią niedzielę przed Bożym Narodzeniem w miejscowej remizie OSP. W ciągu kilku godzin udało się zebrać ponad 21 litrów krwi, co stanowi rekord tej akcji.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Gdańsk",
+   "url": "https://radiogdansk.pl/wiadomosci/region/slupsk/2026/12/21/zebrano-ponad-21-litrow-krwi-akcja-choinka-dla-zycia-z-rekordem/",
+   "data": "2026-12-21T17:56:09+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
@@ -387,19 +439,6 @@
    "zrodlo": "Radio Kielce",
    "url": "https://radiokielce.pl/1466607/mieszkancy-sandomierza-wspolnie-przygotowali-bozonarodzeniowa-szopke/",
    "data": "2026-12-19T17:30:18+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "2d38bc689c48",
-   "tytul": "W Elblągu po raz trzeci wyjechały świąteczne traktory na rzecz chorego Sebastiana Sułkowskiego",
-   "lead": "Trzecia edycja świątecznego przejazdu udekorowanych traktorów po Elblągu miała cel charytatywny. Uczestnicy mogli wesprzeć siedmioletniego Sebastiana Sułkowskiego, który choruje na mukowiscydozę. Chłopiec nie mógł osobiście wziąć udziału w wydarzeniu, ale dla jego rodziców była to ważna forma wsparcia.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Olsztyn",
-   "url": "https://radioolsztyn.pl/swiateczne-traktory-wrocily-do-elblaga/01906921",
-   "data": "2026-12-19T17:12:07+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
@@ -1752,58 +1791,6 @@
    "zrodlo": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
    "data": "2026-12-15T08:00:47+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "82a13d81fed8",
-   "tytul": "Malediwy potwierdziły żłobek dla mant, jeden z zaledwie sześciu znanych na świecie",
-   "lead": "Na Malediwach, w lagunie Maamunagau, zidentyfikowano 42 manty rafowe w pierwszym roku życia. Aż 88,1 procent z nich widziano tam więcej niż raz, a niektóre pojawiały się w każdym roku czteroletniego badania. Ta powtarzalność sprawiła, że lagunę oficjalnie potwierdzono jako pierwszy żłobek mant na Malediwach, jeden z zaledwie sześciu znanych na świecie.",
-   "kategoria": "nature",
-   "kraj": "ŚW",
-   "zrodlo": "The Optimist Daily",
-   "url": "https://www.optimistdaily.com/2026/12/the-maldives-just-confirmed-one-of-only-six-known-manta-ray-nurseries/",
-   "data": "2026-12-15T00:00:09+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "a76149cf3772",
-   "tytul": "Polilaminina pomogła sześciu z ośmiu pacjentów z urazem rdzenia odzyskać ruchy w badaniu pilotażowym",
-   "lead": "Naukowcy z Brazylii opublikowali w serwisie medRxiv, jeszcze przed recenzją, wyniki badania nad polilamininą, laboratoryjnie wytworzoną i ustabilizowaną formą białka lamininy. Preparat podano ośmiu osobom z całkowitym uszkodzeniem rdzenia kręgowego, kilka dni po wypadku. Dwie z nich zmarły z powodu powikłań niezwiązanych z terapią, a po miesiącu pozostała szóstka odzyskała zdolność do ruchów zależnych od woli poniżej poziomu urazu. Ponieważ badanie było małe i nie miało grupy porównawczej, eksperci zastrzegają, że wyniki wymagają dalszej weryfikacji, a brazylijski regulator zatwierdził już formalne badanie kliniczne.",
-   "kategoria": "med",
-   "kraj": "BR",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116390%2Cpolilaminina-moze-chronic-przed-pourazowym-paralizem.html",
-   "data": "2026-12-15T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": true,
-   "rozszerzony": true
-  },
-  {
-   "id": "10745d13ef02",
-   "tytul": "Mieszkanka Tennessee dostała nowy samochód i roczny czynsz po tym, jak twórca internetowy docenił jej życzliwość",
-   "lead": "Twórca internetowy Zachery Dereniowski, znany jako MD Motivator, koncentruje swoje treści na życzliwości i wychodzi na ulicę w poszukiwaniu prostych gestów dobroci. Jedną z takich osób okazała się mieszkanka Tennessee. Za swoją postawę otrzymała 1000 dolarów w gotówce, roczny czynsz i nowy samochód. Dostała też falę wsparcia od internautów. Tekst nie zawiera dalszych szczegółów dotyczących samej sytuacji, w której doszło do spotkania.",
-   "kategoria": "people",
-   "kraj": "US",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
-   "data": "2026-12-14T22:58:44+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "0074adf853c7",
-   "tytul": "Artyści z Portland od 15 lat zbierają fundusze na zabawki dla szpitala dziecięcego",
-   "lead": "W Portland w stanie Oregon od 15 lat odbywa się wydarzenie „Tatas for Toys”, podczas którego artyści estradowi przygotowują pokaz z śpiewem, tańcem, komedią i burleską. Dochód przeznaczany jest na zabawki i pomoce terapeutyczne dla szpitala Doernbecher Children's Hospital. W pierwszym roku zebrano 500 dolarów, a od tamtej pory łącznie ponad 250 tysięcy. Szesnasta edycja odbędzie się 18 grudnia w Aladdin Theater, w nowym, większym miejscu.",
-   "kategoria": "people",
-   "kraj": "US",
-   "zrodlo": "Good Good Good",
-   "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
-   "data": "2026-12-14T20:12:00+00:00",
    "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
