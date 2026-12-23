@@ -1,5 +1,5 @@
 {
- "czas": "2026-12-22T22:03:17.709913+00:00",
+ "czas": "2026-12-23T02:28:29.463638+00:00",
  "zrodla": {
   "https://www.polsatnews.pl/rss/polska.xml": 50,
   "https://www.polsatnews.pl/rss/swiat.xml": 50,
@@ -24,13 +24,13 @@
   "https://www.theguardian.com/world/series/the-upside/rss": 20
  },
  "zajawki": {
-  "probowano": 10,
-  "z_artykulu": 5,
-  "z_rss": 5,
+  "probowano": 2,
+  "z_artykulu": 0,
+  "z_rss": 2,
   "bez_tekstu": 0,
-  "gotowe": 10
+  "gotowe": 2
  },
  "bledy": [],
- "dobrych_nowych": 10,
+ "dobrych_nowych": 2,
  "razem": 150
 }

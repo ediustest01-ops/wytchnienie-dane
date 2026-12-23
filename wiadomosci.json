@@ -1,6 +1,32 @@
 {
- "aktualizacja": "2026-12-22T22:03:17.709913+00:00",
+ "aktualizacja": "2026-12-23T02:28:29.463638+00:00",
  "wiesci": [
+  {
+   "id": "325bed824002",
+   "tytul": "Starsze myszy odzyskały młodzieńcze komórki budujące kości po trzech miesiącach leczenia",
+   "lead": "Starsze samce myszy otrzymywały przez trzy miesiące zastrzyki eksperymentalnego związku przeznaczonego do leczenia starzejących się kości. Po tym czasie miały o ponad 50 procent więcej gąbczastej tkanki kostnej w kościach udowych niż myszy, które nie były leczone.",
+   "kategoria": "med",
+   "kraj": "ŚW",
+   "zrodlo": "The Optimist Daily",
+   "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
+   "data": "2026-12-23T00:00:49+00:00",
+   "przetlumaczone": true,
+   "wstepne": true,
+   "rozszerzony": true
+  },
+  {
+   "id": "b28198409c77",
+   "tytul": "SpaceX: pierwszy w pełni udany lot statku Starship. Statek wylądował w Teksasie",
+   "lead": "Podczas 16. lotu próbnego statek Starship firmy SpaceX odbył pierwszy w pełni udany lot całego systemu, złożonego z rakiety nośnej Super Heavy i samego statku. Po 22,5-godzinnej misji obiekt wylądował w bazie w Teksasie. W trakcie lotu kilkukrotnie okrążył Ziemię, a na orbicie umieścił 24 satelity sieci Starlink. Był to kolejny etap programu testowego tego pojazdu.",
+   "kategoria": "sky",
+   "kraj": "US",
+   "zrodlo": "Interia",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-swiety-graal-technologii-rakietowej-spacex-oglasza-historycz,nId,23592062",
+   "data": "2026-12-22T22:37:47+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "053ae9367efb",
    "tytul": "Artystka z Seattle bezpłatnie usuwa dawne imiona z pończoch świątecznych osób transpłciowych",
@@ -1921,32 +1947,6 @@
    "zrodlo": "Radio Białystok",
    "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/267771",
    "data": "2026-12-16T10:16:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "760dd0017902",
-   "tytul": "Samochody elektryczne stanowią 23 proc. nowych rejestracji w UE i wyprzedzają benzynowe w 12 krajach",
-   "lead": "W ciągu 12 miesięcy do października 2026 r. samochody elektryczne stanowiły 23 proc. nowych rejestracji w Unii Europejskiej. W 12 krajach UE liczba rejestracji aut elektrycznych przewyższyła już liczbę rejestracji aut benzynowych. Autorzy tekstu zauważają, że zależność kierowców od cen ropy zaczyna słabnąć.",
-   "kategoria": "sky",
-   "kraj": "ŚW",
-   "zrodlo": "The Optimist Daily",
-   "url": "https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/",
-   "data": "2026-12-16T00:00:26+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "3c82cb7de22b",
-   "tytul": "Teleskop Webba zaobserwował obiekty planetarne w odległej gromadzie gwiazd",
-   "lead": "Naukowcy z Uniwersytetu Michigan, korzystając z Kosmicznego Teleskopu Jamesa Webba, obserwowali młode egzoplanety w Gromadzie Mgławicy Oriona. Wśród kilkuset analizowanych obiektów wykryto około 40 o masach planetarnych, a część sygnałów zinterpretowano jako rozbłyski. Badacze wskazali też trzech kandydatów na egzoksiężyce, które mogą posiadać atmosfery, choć żaden z nich nie został jeszcze potwierdzony. Zaskakującym wnioskiem jest to, że młode planety potrafią generować rozbłyski, podobnie jak gwiazdy.",
-   "kategoria": "sci",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116415%2Cteleskop-webba-zaobserwowal-obiekty-planetarne-w-dalekiej-gromadzie.html",
-   "data": "2026-12-16T00:00:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
