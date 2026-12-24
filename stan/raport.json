@@ -1,5 +1,5 @@
 {
- "czas": "2026-12-24T18:50:00.348071+00:00",
+ "czas": "2026-12-24T23:30:38.241988+00:00",
  "zrodla": {
   "https://www.polsatnews.pl/rss/polska.xml": 50,
   "https://www.polsatnews.pl/rss/swiat.xml": 50,
@@ -9,10 +9,10 @@
   "https://www.rmf24.pl/feed": 50,
   "https://wydarzenia.interia.pl/feed": 50,
   "https://radio.lublin.pl/feed/": "10 wpisów, po filtrze 3",
-  "https://radiogdansk.pl/feed": "10 wpisów, po filtrze 2",
+  "https://radiogdansk.pl/feed": "BŁĄD",
   "https://www.radiokielce.pl/feed": "10 wpisów, po filtrze 2",
   "https://www.radio.rzeszow.pl/feed": "10 wpisów, po filtrze 4",
-  "https://www.radio.bialystok.pl/rss": "15 wpisów, po filtrze 2",
+  "https://www.radio.bialystok.pl/rss": "BŁĄD",
   "https://radioolsztyn.pl/rss": "100 wpisów, po filtrze 29",
   "https://www.radiolodz.pl/rss": "10 wpisów, po filtrze 1",
   "https://zachod.pl/feed": "100 wpisów, po filtrze 21",
@@ -24,13 +24,13 @@
   "https://www.theguardian.com/world/series/the-upside/rss": 20
  },
  "zajawki": {
-  "probowano": 10,
-  "z_artykulu": 2,
-  "z_rss": 8,
+  "probowano": 0,
+  "z_artykulu": 0,
+  "z_rss": 0,
   "bez_tekstu": 0,
-  "gotowe": 9
+  "gotowe": 0
  },
  "bledy": [],
- "dobrych_nowych": 10,
- "razem": 150
+ "dobrych_nowych": 0,
+ "razem": 146
 }
