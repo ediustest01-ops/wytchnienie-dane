@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-24T23:30:38.241988+00:00",
+ "aktualizacja": "2026-12-25T06:13:24.739967+00:00",
  "wiesci": [
   {
    "id": "e26fd50c1d51",
@@ -1856,45 +1856,6 @@
    "zrodlo": "Radio Zachód",
    "url": "https://zachod.pl/1608382/blekitno-zielona-infrastruktura-w-sp2-w-krosnie/",
    "data": "2026-12-18T06:28:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "e1addd07dc2d",
-   "tytul": "19 z 147 brytyjskich uczelni wykluczyło firmy paliw kopalnych z targów pracy",
-   "lead": "Firmy naftowe i gazowe straciły stoiska na targach pracy w 19 spośród 147 brytyjskich uczelni. W ciągu ostatnich 12 miesięcy kolejne instytucje zakazały rekrutacji branży paliw kopalnych podczas wydarzeń kampusowych oraz przestały ogłaszać w niej oferty pracy. Informacje pochodzą z corocznego uniwersyteckiego rankingu. Zmiana jest efektem nacisków ze strony studentów, którzy chcą, by rekrutacja do przemysłu paliw kopalnych nie odbywała się na terenie uczelni.",
-   "kategoria": "nature",
-   "kraj": "GB",
-   "zrodlo": "The Optimist Daily",
-   "url": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
-   "data": "2026-12-18T00:00:51+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "8553d6024d56",
-   "tytul": "Archeolodzy odkryli pod Śremem ślady neolitycznej osady i osiedla z epoki brązu",
-   "lead": "Archeolodzy z Fundacji Relicta, pracując bez tradycyjnych wykopalisk, rozpoznali w okolicach Śremu nieznane dotąd stanowiska z neolitu i wczesnej epoki brązu. Dzięki zdjęciom lotniczym, satelitarnym i badaniom geofizycznym odkryto w Grzymysławie osadę ludności kultury pucharów lejkowatych z systemem potrójnych rowów. W Mórce znaleziono natomiast ślady ufortyfikowanego osiedla z wczesnej epoki brązu, a także fragmenty naczyń i brązową siekierę. Według naukowców region był w IV tysiącleciu p.n.e. ważnym centrum osadniczym i obrzędowym. Stanowiska są jednak zagrożone, bo leżą na intensywnie uprawianych polach.",
-   "kategoria": "sci",
-   "kraj": "PL",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116480%2Cwielkopolska-slady-neolitycznej-osady-i-osiedla-z-epoki-brazu-odkryli",
-   "data": "2026-12-18T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "b7a7575a1790",
-   "tytul": "Podwodne torfowiska u wybrzeża Mozambiku chronią młode zwierzęta morskie",
-   "lead": "Zatopione lasy, które przekształciły się w podwodne torfowiska, pełnią u brzegów Mozambiku rolę zbliżoną do raf koralowych, dając schronienie młodym zwierzętom morskim. Badacze z ośrodka BCSS ustalili metodą radiowęglową, że najstarsze z tych torfowisk powstały prawie 5 tys. lat temu. W trzech rafach torfowych stwierdzono obecność 26 z 36 gatunków małych ryb, a także rekinów, płaszczek i żółwi. Autorzy apelują o objęcie tych siedlisk ochroną, zwłaszcza tam, gdzie kondycja raf koralowych się pogarsza.",
-   "kategoria": "nature",
-   "kraj": "MZ",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116360%2Cmozambik-lasy-zatopione-przed-tysiacami-lat-chronia-mlode-zwierzat-morskich",
-   "data": "2026-12-18T00:00:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
