@@ -1,6 +1,19 @@
 {
- "aktualizacja": "2026-12-26T18:12:43.576989+00:00",
+ "aktualizacja": "2026-12-26T21:57:19.362723+00:00",
  "wiesci": [
+  {
+   "id": "29ee222b8b8b",
+   "tytul": "Uniwersytet w Wisconsin rozszerza bezpłatne studia dla rodzin zarabiających do 100 tys. dolarów rocznie",
+   "lead": "Uniwersytet w Wisconsin poszerza swój program wsparcia finansowego, który obejmie każdego studenta z rodziny o rocznym dochodzie do 100 tys. dolarów. Program, nazwany Bucky's Tuition Promise od maskotki uczelni, borsuka, od 2018 roku pokrył czesne i opłaty dla 8462 studentów z Wisconsin. Według zapowiedzi zakres wsparcia ma zostać jeszcze rozszerzony, choć podany fragment informacji urywa się, zanim podaje szczegóły.",
+   "kategoria": "people",
+   "kraj": "US",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "data": "2026-12-26T20:10:48+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "f5b483cbd90e",
    "tytul": "Strażacy wydobyli kota, który utknął w 20-metrowej studni w Giełczewie Kolonii",
@@ -621,19 +634,6 @@
    "zrodlo": "Radio Rzeszów",
    "url": "https://radio.rzeszow.pl/385619/zupelne-dobro-przy-wigilijnym-stole-w-rzeszowie/",
    "data": "2026-12-23T09:34:39+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "f02ebf7fe7a6",
-   "tytul": "Wigilia dla samotnych seniorów w Rzeszowie. Organizuje ją Stowarzyszenie Pod Skrzydłem Anioła",
-   "lead": "W Rzeszowie kilkudziesięciu starszym osobom, często samotnym, wysłano zaproszenia na wigilijne spotkanie pod hasłem „Gwiazdo Betlejemska, świeć”. Organizatorem jest Stowarzyszenie Pod Skrzydłem Anioła. Seniorzy chętnie na nie odpowiadają. Każdego roku w pięknie przystrojonej sali mogą poczuć namiastkę świątecznej atmosfery.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Rzeszów",
-   "url": "https://radio.rzeszow.pl/385612/wigilia-z-aniolami-reportaz-anny-lesniewskiej-o-seniorach-z-rzeszowa/",
-   "data": "2026-12-23T09:18:36+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
@@ -1455,19 +1455,6 @@
    "data": "2026-12-20T00:00:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "7d90267170d4",
-   "tytul": "Test słuchu może wcześnie wskazywać nowotwory i inne poważne choroby",
-   "lead": "Według nowych badań test słuchu może pomóc w wykrywaniu groźnych chorób, w tym nowotworów, zanim pojawią się inne objawy. Amerykański inżynier, który opracował ten system, twierdzi, że nadwrażliwość na dźwięki może być wczesnym sygnałem kilku schorzeń, m.in. guzów mózgu i nieregularnego rytmu serca. Z podanego fragmentu nie wynika jeszcze, jak dokładnie działa ta metoda.",
-   "kategoria": "med",
-   "kraj": "US",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
-   "data": "2026-12-19T21:24:54+00:00",
-   "przetlumaczone": true,
-   "wstepne": true,
    "rozszerzony": true
   }
  ]
