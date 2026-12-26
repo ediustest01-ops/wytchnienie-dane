@@ -1,6 +1,19 @@
 {
- "aktualizacja": "2026-12-26T00:07:17.687979+00:00",
+ "aktualizacja": "2026-12-26T06:01:45.408306+00:00",
  "wiesci": [
+  {
+   "id": "455c1fa69354",
+   "tytul": "Polski alpinista uratowany na Matterhornie. Ratownicy działali przy wietrze do 160 km/h",
+   "lead": "Polski alpinista utknął na Grani Lwa na Matterhornie, na wysokości około 3700 metrów, i poprosił o pomoc w świąteczną noc. Silny wiatr, sięgający 160 km/h, uniemożliwił dotarcie do niego zarówno pieszo, jak i śmigłowcem, a dwie próby lotnicze w piątek rano zakończyły się niepowodzeniem. Ostatecznie czterech ratowników dostarczonych śmigłowcem w pobliże przełęczy dotarło do wspinacza drogą lądową, a następnie przetransportowano go do szpitala w Aoście.",
+   "kategoria": "rescue",
+   "kraj": "PL",
+   "zrodlo": "Polsat News",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/polski-alpinista-utknal-na-grani-lwa-akcja-sluzb-w-ekstremalnych-warunkach/",
+   "data": "2026-12-26T05:15:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "3d6745fc3931",
    "tytul": "Entuzjaści motoryzacji przerobili ambulans na sanie i rozwozili prezenty dla potrzebujących rodzin",
@@ -1479,32 +1492,6 @@
    "zrodlo": "RMF24",
    "url": "https://www.rmf24.pl/fakty/polska/news-dobro-nie-zna-granic-juz-po-raz-dziewiaty-rmf-fm-i-sluchacze,nIdn,1031033",
    "data": "2026-12-19T06:18:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "102e83ee17ba",
-   "tytul": "Lasy pochłaniają więcej dwutlenku węgla, niż dotąd sądzono",
-   "lead": "Naukowcy z Oregon State University przeanalizowali słoje drzew z 144 gatunków. Wynika z nich, że w latach 1901–2014 lasy na świecie zwiększyły tempo fotosyntezy o 25 proc., czyli bardziej, niż przewidywały modele klimatyczne. Ponad 60 proc. wzrostu efektywności wykorzystania wody przez drzewa wynika właśnie z tego przyspieszenia. Autorzy wskazują, że to ważny argument za ochroną i odbudową lasów.",
-   "kategoria": "nature",
-   "kraj": "ŚW",
-   "zrodlo": "RMF24",
-   "url": "https://www.rmf24.pl/fakty/nauka/news-lasy-pochlaniaja-wiecej-dwutlenku-wegla-niz-myslelismy,nIdn,1031014",
-   "data": "2026-12-19T05:40:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "17991c2c3106",
-   "tytul": "Na Uniwersytecie Rzeszowskim wręczono nagrody Laur Studenta 2026, wyróżniono wykładowców",
-   "lead": "Podczas gali Laur Studenta 2026 na Uniwersytecie Rzeszowskim wyróżniono wykładowców, którzy wspierają studentów poza przekazywaniem wiedzy. W kategorii Przyjaciel Studenta wybrano po jednym kandydacie z każdego wydziału.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Rzeszów",
-   "url": "https://radio.rzeszow.pl/384510/gala-laur-studenta-2026-na-uniwersytecie-rzeszowskim-poznalismy-laureatow/",
-   "data": "2026-12-19T05:33:26+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
