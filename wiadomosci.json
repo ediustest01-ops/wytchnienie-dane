@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-25T19:54:35.055638+00:00",
+ "aktualizacja": "2026-12-26T00:07:17.687979+00:00",
  "wiesci": [
   {
    "id": "3d6745fc3931",
@@ -1506,58 +1506,6 @@
    "url": "https://radio.rzeszow.pl/384510/gala-laur-studenta-2026-na-uniwersytecie-rzeszowskim-poznalismy-laureatow/",
    "data": "2026-12-19T05:33:26+00:00",
    "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "68d805c6e6c1",
-   "tytul": "Archeolodzy odkryli jedne z najstarszych śladów człowieka w Europie Środkowej",
-   "lead": "W Drabach na Wyżynie Wieluńskiej w województwie łódzkim archeolodzy z Uniwersytetu Wrocławskiego znaleźli kamienne narzędzia sprzed nawet 500 tysięcy lat. To jedne z najstarszych śladów człowieka w tej części Europy, a ich miejsce w jaskini zachowało się wyjątkowo dobrze. Badania prowadził zespół prof. Andrzeja Wiśniewskiego w latach 2023–2025. Według archeologów narzędzia służyły raczej do krojenia, a dokładniejsze analizy mikroskopowe zaplanowano na początek 2027 roku.",
-   "kategoria": "sci",
-   "kraj": "PL",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116497%2Clodzkie-archeolodzy-odkryli-jedne-z-najstarszych-sladow-czlowieka-w-europie",
-   "data": "2026-12-19T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "1f79f3efc4ff",
-   "tytul": "FDA zatwierdziła pierwszy test krwi do przesiewowego wykrywania około 100 nowotworów",
-   "lead": "Amerykańska Agencja Żywności i Leków dopuściła do użycia test Gallery firmy Grail, który z próbki krwi pozwala wykrywać około 100 nowotworów u osób w wieku co najmniej 50 lat. Test nie zastępuje dotychczasowych badań przesiewowych, a w USA kosztuje od 799 do około 1000 dolarów i nie jest refundowany. Z badań w USA i Kanadzie wynika, że u 77 proc. osób z wynikiem pozytywnym rzeczywiście rozwijała się choroba nowotworowa, a wyników fałszywie pozytywnych jest niewiele. Brakuje jednak dowodów, że takie badanie zmniejsza ryzyko zgonu, dlatego eksperci przypominają, by nie ignorować niepokojących objawów nawet przy negatywnym wyniku.",
-   "kategoria": "med",
-   "kraj": "US",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116464%2Cpierwszy-test-krwi-do-przesiewowego-wykrywania-okolo-100-nowotworow",
-   "data": "2026-12-19T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "13815ee2bed9",
-   "tytul": "Prof. Sławomira Wronkowska-Jaśkiewicz doktorem honoris causa Uniwersytetu Szczecińskiego",
-   "lead": "Uniwersytet Szczeciński nadał w piątek tytuł doktora honoris causa profesor Sławomirze Wronkowskiej-Jaśkiewicz za zasługi dla polskiej kultury prawnej i działanie na rzecz demokratycznego państwa prawnego. W wystąpieniu podkreśliła, że jakość prawa zależy od ludzi, którzy je tworzą, interpretują i stosują, dlatego uniwersytety powinny kształtować ich umysły i sumienia. Laudację wygłosił promotor, prof. Wojciech Patryas, doceniając jej dorobek z zakresu teorii prawa, wykładni i legislacji. Uhonorowana uczestniczyła w pracach nad Konstytucją RP z 1997 roku, a w latach 2010–2019 była sędzią Trybunału Konstytucyjnego.",
-   "kategoria": "sci",
-   "kraj": "PL",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116517%2Cprof-slawomira-wronkowska-jaskiewicz-doktorem-honoris-causa-uniwersytetu",
-   "data": "2026-12-19T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "a8bf940ecc35",
-   "tytul": "Pies Gibson z nowotworem kości dostał trzy miesiące życia; siedem lat później jest wolny od choroby",
-   "lead": "W 2019 roku do ośrodka Best Friends w Los Angeles trafił pies Gibson z szybko rosnącym guzem. Po jego usunięciu rozpoznano mięsaka, rzadkiego nowotworu, a opiekunowie usłyszeli, że psu zostały trzy miesiące. Zespół postanowił wypełnić ten czas wyjątkowymi przeżyciami, jak wizyta na plaży czy rzut piłki na stadionie Dodgers. Tymczasem stan psa nie pogorszył się, lecz poprawił: dziś, siedem lat później, Gibson jest wolny od choroby i wciąż szuka nowego domu.",
-   "kategoria": "nature",
-   "kraj": "US",
-   "zrodlo": "Good Good Good",
-   "url": "https://www.goodgoodgood.co/articles/shelter-dog-gibson-best-friends-animal-society",
-   "data": "2026-12-18T20:51:00+00:00",
-   "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
   }
