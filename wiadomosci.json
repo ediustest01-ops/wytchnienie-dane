@@ -1,6 +1,71 @@
 {
- "aktualizacja": "2026-12-27T16:17:38.706752+00:00",
+ "aktualizacja": "2026-12-27T21:28:11.646028+00:00",
  "wiesci": [
+  {
+   "id": "2fe43478e33d",
+   "tytul": "Mały chow chow zamieszkał z papieżem w Pałacu Apostolskim",
+   "lead": "Pies o imieniu Max mieszka teraz w Pałacu Apostolskim, gdzie biega po dziedzińcu Świętego Damazego pod opieką zakonnic z papieskiego apartamentu. Jak podała włoska telewizja Mediaset, szczeniak przebywa wśród żandarmów, gwardzistów szwajcarskich i kardynałów. Ma też dostęp do ogrodów w Castel Gandolfo, dokąd papież Leon XIV jeździ niemal co tydzień, i prawdopodobnie zostanie tam na stałe, gdy dorośnie. Przypomniano również, że wcześniej Benedykt XVI miał w Watykanie dwa koty.",
+   "kategoria": "nature",
+   "kraj": "ŚW",
+   "zrodlo": "RMF24",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-maly-chow-chow-zamieszkal-z-papiezem-w-palacu-apostolskim,nIdn,1031878",
+   "data": "2026-12-27T20:10:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "34e127c7b456",
+   "tytul": "Los Angeles zebrało 3,3 mld galonów deszczówki po grudniowych burzach",
+   "lead": "Po silnych grudniowych burzach, które przyniosły kilka dni intensywnych opadów, władze Los Angeles poinformowały o sukcesie w gromadzeniu wody. Miasto zdołało zebrać i zmagazynować 3,3 miliarda galonów wód opadowych, czyli tyle, ile wystarczyłoby do napełnienia ponad 5000 basenów olimpijskich. Samych tylko dni od 30 listopada do 2 grudnia wystarczyło, by zgromadzić bardzo dużą ilość wody. Informację przekazał serwis Good News Network.",
+   "kategoria": "nature",
+   "kraj": "US",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+   "data": "2026-12-27T19:28:23+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "b034bf4b7e1c",
+   "tytul": "Ponad 4,2 mln euro na ochronę żółwia błotnego i pięciu gatunków płazów na Warmii i Mazurach",
+   "lead": "Na ochronę żółwia błotnego i pięciu gatunków płazów na terenach Natura 2000 w północno-wschodniej Polsce trafi ponad 4,2 mln euro. Pięcioletni projekt obejmie między innymi przejścia dla zwierząt pod drogami, odbudowę zbiorników wodnych oraz zimowe kryjówki dla płazów. W przedsięwzięcie zaangażowany jest Park Krajobrazowy Puszczy Rominckiej. Łącznie objętych zostanie sześć gatunków, w tym żółw błotny.",
+   "kategoria": "nature",
+   "kraj": "PL",
+   "zrodlo": "Radio Olsztyn",
+   "url": "https://radioolsztyn.pl/zolwie-i-plazy-pod-specjalna-ochrona-wielki-projekt-obejmie-warmie-i-mazury/01907788",
+   "data": "2026-12-27T19:00:42+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "eb5efee5e004",
+   "tytul": "Ruchoma szopka w kościele w Sworach przyciąga wiernych z całego powiatu",
+   "lead": "Bożonarodzeniowa szopka ruchoma w kościele pw. Najświętszego Serca Pana Jezusa w Sworach zachwyca pomysłowością i rozmiarem. Przyjeżdżają do niej wierni z całego powiatu bialskiego oraz z pobliskiej Białej Podlaskiej. Jak wyjaśniono, zamysłem było pokazanie, że Boże Narodzenie wkracza w życie człowieka. Dlatego w szopce znajduje się wiele scenek rodzajowych nawiązujących do realiów czasów narodzin Jezusa.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Lublin",
+   "url": "https://radio.lublin.pl/2026/12/nieoczekiwane-i-fantastyczne-ruchoma-szopka-w-lubelskiem-zachwyca-pomyslowoscia-zdjecia/",
+   "data": "2026-12-27T18:31:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "eed984175917",
+   "tytul": "W Grecji odkryto starożytną mozaikę z tysięcy kamyków w sali, w której uczył Arystoteles",
+   "lead": "W Mieza w Północnej Grecji archeolodzy odsłonili podłogową mozaikę złożoną z tysięcy drobnych kamyków, licząca około 2500 lat. Zajmuje ona 150 metrów kwadratowych i znajdowała się w królewskiej szkole, zbudowanej dla Aleksandra Wielkiego. Według relacji to właśnie tam w połowie IV wieku p.n.e. uczył Arystoteles. Odkrycie opisał serwis Good News Network.",
+   "kategoria": "sci",
+   "kraj": "GR",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+   "data": "2026-12-27T16:39:05+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "51f96fab7f89",
    "tytul": "Nadwyżki jedzenia po świętach trafiają do jadłodzielni w Rzeszowie",
@@ -1466,19 +1531,6 @@
    "zrodlo": "RMF24",
    "url": "https://www.rmf24.pl/fakty/swiat/news-polscy-lekarze-w-afryce-wykonujemy-zabiegi-na-granicy-zycia-,nIdn,1031195",
    "data": "2026-12-21T07:24:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "7655fee98963",
-   "tytul": "Wigilia na krośnieńskim Rynku. Mieszkańcy spotkali się przy wspólnym stole",
-   "lead": "W sercu Krosna, na krośnieńskim Rynku, odbyła się miejska wigilia, na którą przyszli mieszkańcy, by spotkać się przed świętami. Potrawy przygotowali miejscowi restauratorzy, a strażacy z Ochotniczych Straży Pożarnych częstowali zebranych grochówką. Wieczór uświetniły występy Studia Piosenki Metro Krosno oraz Karoliny Smolińskiej.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Rzeszów",
-   "url": "https://radio.rzeszow.pl/384904/krosno-przy-wspolnym-wigilijnym-stole-swiateczne-spotkanie-na-rynku/",
-   "data": "2026-12-20T18:53:59+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
