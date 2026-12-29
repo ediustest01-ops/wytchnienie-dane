@@ -1,5 +1,5 @@
 {
- "czas": "2026-12-28T20:51:01.126181+00:00",
+ "czas": "2026-12-29T03:44:09.864126+00:00",
  "zrodla": {
   "https://www.polsatnews.pl/rss/polska.xml": 50,
   "https://www.polsatnews.pl/rss/swiat.xml": 50,
@@ -8,7 +8,7 @@
   "https://naukawpolsce.pap.pl/all/rss.xml": 10,
   "https://www.rmf24.pl/feed": 50,
   "https://wydarzenia.interia.pl/feed": 50,
-  "https://radio.lublin.pl/feed/": "10 wpisów, po filtrze 0",
+  "https://radio.lublin.pl/feed/": "10 wpisów, po filtrze 1",
   "https://radiogdansk.pl/feed": "10 wpisów, po filtrze 2",
   "https://www.radiokielce.pl/feed": "10 wpisów, po filtrze 0",
   "https://www.radio.rzeszow.pl/feed": "10 wpisów, po filtrze 1",
@@ -28,7 +28,7 @@
   "z_artykulu": 0,
   "z_rss": 5,
   "bez_tekstu": 0,
-  "gotowe": 5
+  "gotowe": 0
  },
  "bledy": [],
  "dobrych_nowych": 5,
