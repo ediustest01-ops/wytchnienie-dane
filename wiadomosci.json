@@ -1,6 +1,45 @@
 {
- "aktualizacja": "2026-12-29T03:44:09.864126+00:00",
+ "aktualizacja": "2026-12-29T12:40:02.667629+00:00",
  "wiesci": [
+  {
+   "id": "edc537281bac",
+   "tytul": "Jadłodzielnia PCK w Lublinie jest czynna całą dobę. Można tam oddać świąteczne jedzenie",
+   "lead": "Po świętach wolontariusze Polskiego Czerwonego Krzyża apelują, by nie wyrzucać jedzenia, które zostało. Nadwyżki ze świątecznego stołu można oddać w Jadłodzielni PCK w Lublinie, czynnej całodobowo przez siedem dni w tygodniu. Szczegóły przybliża dyrektor Lubelskiego Oddziału Okręgowego PCK Maciej Budka.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Lublin",
+   "url": "https://radio.lublin.pl/2026/12/jadlodzielnia-pck-czynna-cala-dobe-swiatecznymi-potrawami-mozna-podzielic-sie-z-innymi/",
+   "data": "2026-12-29T10:30:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "ca34825008b5",
+   "tytul": "Naukowcy z Uniwersytetu Gdańskiego opisali dwa nowe gatunki roztoczy u szakali na Pomorzu",
+   "lead": "Naukowcy z Wydziału Biologii Uniwersytetu Gdańskiego opisali dwa nieznane dotąd gatunki pasożytniczych roztoczy, które występują u szakali złocistych z Juraty i Kosakowa. To pierwsze na świecie stwierdzenie tej grupy pasożytów u dzikich psowatych, wcześniej znanej wyłącznie u psów domowych. Zwierzęta nie wykazywały objawów chorobowych. Odkrycie ma znaczenie w kontekście ekspansji szakala w Europie, dlatego zespół planuje dalsze badania na większej liczbie osobników.",
+   "kategoria": "sci",
+   "kraj": "PL",
+   "zrodlo": "Radio Gdańsk",
+   "url": "https://radiogdansk.pl/wiadomosci/2026/12/29/nowe-dla-nauki-gatunki-pasozytniczych-roztoczy-na-pomorzu/",
+   "data": "2026-12-29T08:19:23+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "055da3178d72",
+   "tytul": "Naukowcy z Uniwersytetu Zielonogórskiego finalizują uruchomienie aparatury w Chile",
+   "lead": "Naukowcy z Instytutu Astronomii Uniwersytetu Zielonogórskiego finalizują uruchomienie kolejnej nowoczesnej aparatury badawczej na chilijskiej pustyni Atakama. Urządzenie będzie obsługiwane zdalnie z Zielonej Góry i posłuży m.in. do badania okolic centrum galaktyki, poszukiwania egzoplanet oraz śledzenia obiektów na orbicie okołoziemskiej. Trwają jeszcze prace techniczne, a badania mają ruszyć wkrótce.",
+   "kategoria": "sci",
+   "kraj": "PL",
+   "zrodlo": "Radio Zachód",
+   "url": "https://zachod.pl/1612248/zielonogorscy-naukowcy-gotowi-do-badan-kosmosu-nowy-teleskop-uz-w-chile/",
+   "data": "2026-12-29T07:35:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "ecaf4f243ea1",
    "tytul": "Klony sekwoi olbrzymich z 3000-letnich drzew zapuszczają korzenie w Detroit",
@@ -64,6 +103,19 @@
    "data": "2026-12-29T00:00:01+00:00",
    "przetlumaczone": true,
    "wstepne": true,
+   "rozszerzony": true
+  },
+  {
+   "id": "c8c10be72dc1",
+   "tytul": "Mapa Mgławicy Laguna pomaga lepiej zrozumieć Drogę Mleczną",
+   "lead": "Nowa mapa Mgławicy Laguna pozwoliła astronomom rozwiązać zagadkę, z którą zmagali się od ok. 80 lat: nie zgadzały się wyniki dwóch sprawdzonych metod określania składu międzygwiazdowego gazu w Drodze Mlecznej. Zespół Amrity Singh z Uniwersytetu Chilijskiego uwzględnił wahania temperatury w gazie, dzięki czemu obie metody dały zgodne wyniki dla tlenu. Obserwacje wykonał instrument Local Volume Mapper przeglądu SDSS w Obserwatorium Las Campanas, a sama mgławica leży ok. 4 tys. lat świetlnych od Ziemi. Badacze chcą teraz tej metody użyć przy innych obłokach gazu.",
+   "kategoria": "sci",
+   "kraj": "ŚW",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116603%2Cmapa-mglawicy-laguna-pomaga-lepiej-zrozumiec-droge-mleczna.html",
+   "data": "2026-12-29T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
    "rozszerzony": true
   },
   {
@@ -400,19 +452,6 @@
    "zrodlo": "Radio Zachód",
    "url": "https://zachod.pl/1611325/zbyt-duzo-jedzenia-po-swietach-mozesz-oddac-je-do-jadlodzielni/",
    "data": "2026-12-27T07:10:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "f036ce10dfc7",
-   "tytul": "Jadłodzielnia PCK w Lublinie działa całodobowo. Wolontariusze apelują, by nie wyrzucać jedzenia po świętach",
-   "lead": "Wolontariusze Polskiego Czerwonego Krzyża proszą, by po świętach nie wyrzucać żywności. Jadłodzielnia PCK w Lublinie jest czynna całodobowo, przez siedem dni w tygodniu. Jak mówi rzecznik lubelskiego oddziału PCK Katarzyna Nastaj, po świętach w domach zwykle zostaje wiele artykułów spożywczych, dlatego warto je oddawać zamiast wyrzucać.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Lublin",
-   "url": "https://radio.lublin.pl/2026/12/warto-sie-dzielic-nie-wyrzucajmy-jedzenia-po-swietach/",
-   "data": "2026-12-27T06:01:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
@@ -1414,58 +1453,6 @@
    "zrodlo": "Polsat News",
    "url": "https://www.polsatnews.pl/wiadomosc/2026-12-22/wsiadl-do-smiglowca-i-uratowal-zycie-zaginionego-seniora-odnalazl-w-siedem-minut/",
    "data": "2026-12-22T12:53:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "daa7c51d7f39",
-   "tytul": "Radio Gdańsk organizuje świąteczną licytację bombek. Dochód trafi do hospicjum",
-   "lead": "Słuchacze Radia Gdańsk po raz kolejny licytowali świąteczne bombki przygotowane przez znane osoby ze świata kultury i sportu. Najwyżej wylicytowano bombkę Abelarda Gizy, która poszła za tysiąc złotych. Pamiątka od piłkarzy Lechii Gdańsk osiągnęła cenę 620 złotych, a bombka Tomasza Ciachorowskiego 500 złotych. Cały dochód zostanie przeznaczony na wsparcie przebudowy Hospicjum im. ks. E. Dutkiewicza SAC.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Gdańsk",
-   "url": "https://radiogdansk.pl/wiadomosci/2026/12/22/gwiazdy-maluja-gwiazdy-swiateczna-licytacja-w-radiu-gdansk/",
-   "data": "2026-12-22T12:05:02+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "2e76233cd1fd",
-   "tytul": "Polski Czerwony Krzyż w Lublinie organizuje świąteczne spotkanie dla samotnych i potrzebujących",
-   "lead": "Polski Czerwony Krzyż w Lublinie organizuje przedświąteczne spotkanie przy wspólnym stole. Wydarzenie jest skierowane przede wszystkim do seniorów, osób samotnych i potrzebujących wsparcia. Jak mówi dyrektor Lubelskiego Oddziału Okręgowego PCK Maciej Budka, najważniejsza będzie możliwość wspólnego spędzenia czasu i posiłku.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Lublin",
-   "url": "https://radio.lublin.pl/2026/12/gwiazdka-z-pck-swiateczne-spotkanie-dla-samotnych-i-potrzebujacych/",
-   "data": "2026-12-22T08:33:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "a4934c364a68",
-   "tytul": "W Warszawie odbędzie się Wigilia dla samotnych i potrzebujących. Bez zapisów i zaproszeń",
-   "lead": "W kompleksie EXPO XXI na Woli w Warszawie odbędzie się wigilijna wieczerza dla osób samotnych, seniorów i osób w kryzysie. Nie trzeba zapisywać się wcześniej ani przedstawiać dokumentów. Goście otrzymają tradycyjne potrawy, podzielą się opłatkiem i wspólnie pokolędują. Drzwi zostaną otwarte o 14:00, a oficjalne rozpoczęcie o 15:00. Organizatorzy spodziewają się ponad 1500 osób, a wolontariusze mogą dołączyć do przygotowań 23 i 24 grudnia.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio dla Ciebie",
-   "url": "https://www.rdc.pl/aktualnosci/warszawa/ogromna-wigilia-w-warszawie-moze-wziac-w-niej-udzial-kazdy_4IQFGRK3Wdglv8e3WVmQ",
-   "data": "2026-12-22T08:06:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "31f2f7b789d5",
-   "tytul": "Praca magisterska z fizyki z Uniwersytetu Jana Kochanowskiego nagrodzona jako najlepsza w 2026 roku",
-   "lead": "Polskie Towarzystwo Fizyczne przyznało główną nagrodę za najlepszą pracę magisterską z nauk fizycznych w 2026 roku Krzysztofowi Kyziołowi, absolwentowi Uniwersytetu Jana Kochanowskiego. Jego praca dotyczyła mechaniki kwantowej i poszukiwania odstępstw od prawa rozpadu promieniotwórczego, w tym efektu Zeno, czyli spowolnienia tempa rozpadu. Autor wskazuje, że takie badania mogą w przyszłości pomóc w informatyce kwantowej i medycynie, na przykład przy szacowaniu dawek promieniowania w terapii. Obecnie Krzysztof Kyzioł jest studentem Szkoły Doktorskiej UJK.",
-   "kategoria": "sci",
-   "kraj": "PL",
-   "zrodlo": "Radio Kielce",
-   "url": "https://radiokielce.pl/1466959/nasz-fizyk-z-nagroda-za-najlepsza-prace-roku/",
-   "data": "2026-12-22T06:37:45+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
