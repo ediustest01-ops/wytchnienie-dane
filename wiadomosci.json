@@ -1,6 +1,71 @@
 {
- "aktualizacja": "2026-12-30T01:53:43.790534+00:00",
+ "aktualizacja": "2026-12-30T09:25:24.116928+00:00",
  "wiesci": [
+  {
+   "id": "081f8e0abb39",
+   "tytul": "Holenderski WasteBar wymienia niedopałki papierosów na żywność",
+   "lead": "W holenderskim WasteBar niedopałki papierosów są wymieniane na żywność, dzięki czemu odpad staje się w tym miejscu swego rodzaju walutą. Krótki fragment materiału nie zawiera dalszych szczegółów.",
+   "kategoria": "nature",
+   "kraj": "NL",
+   "zrodlo": "The Optimist Daily",
+   "url": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+   "data": "2026-12-30T00:00:45+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "c82f100334c1",
+   "tytul": "Bioloon: biodegradowalny balon, który ma trafić do sprzedaży w 2028 roku",
+   "lead": "Opracowano biodegradowalny balon o nazwie Bioloon, który ma się rozkładać w środowisku. Producent planuje wprowadzić go na rynek do 2028 roku, więc na razie to projekt.",
+   "kategoria": "sci",
+   "kraj": "ŚW",
+   "zrodlo": "The Optimist Daily",
+   "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
+   "data": "2026-12-30T00:00:29+00:00",
+   "przetlumaczone": true,
+   "wstepne": true,
+   "rozszerzony": true
+  },
+  {
+   "id": "94a50a62928c",
+   "tytul": "Uniwersytet Yale zapewni bezpłatne studia rodzinom o dochodach poniżej 200 tys. dolarów",
+   "lead": "Uniwersytet Yale zapowiedział, że od 2026 roku czesne będzie bezpłatne dla studentów z rodzin zarabiających mniej niż 200 tys. dolarów rocznie. Zmiana ma ułatwić dostęp do studiów.",
+   "kategoria": "people",
+   "kraj": "US",
+   "zrodlo": "The Optimist Daily",
+   "url": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+   "data": "2026-12-30T00:00:14+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "3c3221405153",
+   "tytul": "Płatności dla mieszkańców za ochronę lasu deszczowego na małej wyspie w Afryce",
+   "lead": "Mieszkańcy małej afrykańskiej wyspy otrzymują płatności za ochronę lasu deszczowego. Jak wynika z tytułu materiału, ten model zmienia dotychczasowe, kolonialne zależności na wyspie.",
+   "kategoria": "nature",
+   "kraj": "ŚW",
+   "zrodlo": "The Optimist Daily",
+   "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+   "data": "2026-12-30T00:00:11+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "8f1f391a0db0",
+   "tytul": "Naukowcy z Uniwersytetu Medycznego we Wrocławiu badają zastosowanie larw w diagnostyce sepsy",
+   "lead": "Zespół z Uniwersytetu Medycznego we Wrocławiu opracowuje metodę, która ma przyspieszyć wykrywanie sepsy z wykorzystaniem larw barciaka większego. Larwy reagują na obecność drobnoustrojów w próbce pacjenta w charakterystyczny sposób, a algorytm sztucznej inteligencji analizuje ich ruch i aktywność. Według twórców wynik ma być gotowy w ciągu około 20 minut, co pozwoliłoby lekarzom podejmować pierwsze decyzje terapeutyczne, zanim będą dostępne standardowe wyniki badań mikrobiologicznych. Projekt ALERT-SEP otrzymał 700 tys. zł dofinansowania z Fundacji na rzecz Nauki Polskiej, a docelowo ma stać się narzędziem wspomagającym szpitale.",
+   "kategoria": "med",
+   "kraj": "PL",
+   "zrodlo": "Nauka w Polsce",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116627%2Cwroclaw-naukowcy-z-uniwersytetu-medycznego-pracuja-nad-zastosowaniem-larw-w",
+   "data": "2026-12-30T00:00:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": true,
+   "rozszerzony": true
+  },
   {
    "id": "43df1fc0eea6",
    "tytul": "Fryzjer z Chełma strzyże bez snu, by zebrać pieniądze na leczenie 4-letniego Szymona",
@@ -1220,32 +1285,6 @@
    "url": "https://radio.rzeszow.pl/385619/zupelne-dobro-przy-wigilijnym-stole-w-rzeszowie/",
    "data": "2026-12-23T09:34:39+00:00",
    "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "0cab22e69976",
-   "tytul": "Kenia pokonała ebolę: od 42 dni w kraju nie odnotowano nowych zakażeń",
-   "lead": "Kenijskie Ministerstwo Zdrowia ogłosiło koniec epidemii wirusa ebola, ponieważ przez 42 dni nie odnotowano nowych zakażeń. W czasie ogniska w kraju potwierdzono dziewięć przypadków szczepu Bundibugyo, a dwie osoby zmarły. Ostatni zarażony pacjent opuścił szpital 11 listopada. Sąsiednie Kongo wciąż zmaga się z trudną sytuacją, bo od maja odnotowano tam ponad 13 tysięcy zakażeń.",
-   "kategoria": "med",
-   "kraj": "KE",
-   "zrodlo": "Interia",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-kamien-milowy-w-walce-z-ebola-kenia-dokonala-przelomu,nId,23592109",
-   "data": "2026-12-23T08:17:43+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "9f7632a8feb6",
-   "tytul": "Voyager jako pierwszy bez tankowania okrążył Ziemię. Rekord wciąż niepobity",
-   "lead": "Czterdzieści lat temu samolot Voyager wylądował po dziewięciu dniach lotu, stając się pierwszym samolotem, który bez tankowania okrążył Ziemię. Pomysł powstał na serwetce, a autorami projektu byli bracia Dick i Burt Rutan oraz Jeana Yeager. Ten rekord nadal nie został pobity.",
-   "kategoria": "sci",
-   "kraj": "ŚW",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/events061223/",
-   "data": "2026-12-23T08:00:00+00:00",
-   "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
   }
