@@ -1,6 +1,19 @@
 {
- "aktualizacja": "2026-12-31T15:20:58.248363+00:00",
+ "aktualizacja": "2026-12-31T21:53:37.141252+00:00",
  "wiesci": [
+  {
+   "id": "df34e7341832",
+   "tytul": "Prywatni właściciele ziemi w RPA dobrowolnie przekazują swoje posiadłości pod ochronę przyrody",
+   "lead": "W tym roku prywatni właściciele ziemi w Republice Południowej Afryki dobrowolnie przeznaczyli swoje posiadłości na nowe obszary chronione. Miejsce to, nazywane przez naukowców Królestwem Kwiatów, leży w jednym z najpiękniejszych zakątków Afryki. Około 70 procent z ok. 9500 gatunków roślin rosnących tam nie występuje nigdzie indziej na Ziemi. Co roku miliony dzikich kwiatów pokrywają nadmorskie łąki.",
+   "kategoria": "nature",
+   "kraj": "ZA",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "data": "2026-12-31T16:30:19+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "67558a365bfe",
    "tytul": "Fryzjer z Chełma zebrał ponad 2 mln zł na leczenie 4-letniego Szymona",
@@ -24,6 +37,19 @@
    "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
    "data": "2026-12-31T14:00:15+00:00",
    "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "17c263e30923",
+   "tytul": "Julita i Marek z Oławy znaleźli dach nad głową dzięki pani Barbarze. 24 grudnia urodziła się ich córka",
+   "lead": "Historia Julity i Marka z Oławy, nagłośniona przez Polsat News, ma szczęśliwe zakończenie. Młodzi ludzie, którzy tuż przed Bożym Narodzeniem zostali bez dachu nad głową, znaleźli schronienie dzięki pani Barbarze, która pomogła im z potrzeby serca. Tego samego dnia, 24 grudnia, na świat przyszła ich córka Oliwia.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Polsat News",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/podwojny-wigilijny-cud-w-historii-julity-i-marka-parze-grozila-bezdomnosc/",
+   "data": "2026-12-31T13:16:00+00:00",
+   "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
   },
@@ -1146,19 +1172,6 @@
    "rozszerzony": true
   },
   {
-   "id": "69787088fe53",
-   "tytul": "Dzielnicowy z Oławy pomógł młodej parze bez dachu nad głową. Kobieta urodziła córkę",
-   "lead": "Kilka dni przed Wigilią młoda para z Oławy została bez dachu nad głową. Jak relacjonuje policja, na ich drodze stanął dzielnicowy, który nie pozostał obojętny i w ciągu kilku godzin zapewnił parze mieszkanie oraz potrzebną opiekę. W czwartek 25-letnia kobieta urodziła córeczkę. Dzięki szybkiej reakcji para ma teraz miejsce do życia.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Interia",
-   "url": "https://wydarzenia.interia.pl/dolnoslaskie/news-tuz-przed-swietami-stracili-dom-w-wigilie-25-latka-urodzila,nId,23592712",
-   "data": "2026-12-25T09:45:33+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
    "id": "bd6a6a1aa68f",
    "tytul": "Leśnicy wspominają tradycję dzielenia się wigilijnym jedzeniem ze zwierzętami",
    "lead": "Leśnicy z Nadleśnictwa Łomża przypominają dawną tradycję wspólnego wigilijnego stołu dla ludzi i zwierząt. Jak mówi nadleśniczy Dariusz Godlewski, kiedyś karmę, na przykład marchew i warzywa, wykładano pod świerkami, a na choinkach wieszano smakołyki dla ptaków. Dziś zwierzęta dokarmia się częściej i regularnie, nie tylko w święta, a leśnicy kupują gotowe produkty, na przykład kulki czy pyzy ptasie. Wielu leśników przekazywało też z pokolenia na pokolenie przepisy na potrawy oparte na darach lasu.",
@@ -1181,32 +1194,6 @@
    "url": "https://scienceinpoland.pl/aktualnosci/news%2C116598%2Cnasa-pokazala-ostatnie-zdjecia-z-misji-mars-odyssey.html",
    "data": "2026-12-25T00:00:00+00:00",
    "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "e26fd50c1d51",
-   "tytul": "Kobyla Góra ponownie zyska prawa miejskie od 1 stycznia 2027 roku",
-   "lead": "Wieś Kobyla Góra na pograniczu Wielkopolski i Dolnego Śląska odzyska status miasta. Straciła prawa miejskie w 1793 roku, gdy była niewielką osadą. W konsultacjach społecznych, zakończonych 20 lutego 2026 roku, 472 z 829 uczestniczących mieszkańców poparło zmianę, a 290 było przeciw. Zatwierdzenie w formie rozporządzenia Rady Ministrów sprawia, że od 1 stycznia 2027 roku miejscowość znów będzie miastem.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "RMF24",
-   "url": "https://www.rmf24.pl/regiony/poznan/news-po-233-latach-znow-stanie-sie-miastem-historyczna-zmiana-w-w,nIdn,1031317",
-   "data": "2026-12-24T18:21:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "a3bdd0adefb2",
-   "tytul": "W Seulu wróciły wydry euroazjatyckie do rzeki Han po ok. 30 latach nieobecności",
-   "lead": "Naukowcy z Seulu od dekady odnotowują stopniowy powrót wydry euroazjatyckiej do rzeki Han, z której gatunek zniknął około 30 lat temu. Drapieżnik ponownie zajmuje miejsce na szczycie łańcucha pokarmowego w jednej z największych metropolii świata.",
-   "kategoria": "nature",
-   "kraj": "KR",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-   "data": "2026-12-24T16:30:59+00:00",
-   "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
   }
