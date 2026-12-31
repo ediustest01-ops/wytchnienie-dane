@@ -1,6 +1,19 @@
 {
- "aktualizacja": "2026-12-30T23:41:15.921604+00:00",
+ "aktualizacja": "2026-12-31T06:34:26.870571+00:00",
  "wiesci": [
+  {
+   "id": "cb08538b8de0",
+   "tytul": "Karolina Północna: masowe umorzenie zaległych długów medycznych",
+   "lead": "W Karolinie Północnej przeprowadzono szeroko zakrojone uporządkowanie zaległych długów medycznych, a te zostały umorzone. Artykuł The Optimist Daily wpisuje tę zmianę w szerszy obraz 2026 roku, w którym w wielu miejscach na świecie ludzie domagali się przemian i w znacznej części je wywalczyli.",
+   "kategoria": "people",
+   "kraj": "US",
+   "zrodlo": "The Optimist Daily",
+   "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
+   "data": "2026-12-31T00:00:54+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "09c10db55249",
    "tytul": "Sylwestry przyjazne osobom z autyzmem: odliczanie z bańkami mydlanymi zamiast fajerwerków",
@@ -1272,32 +1285,6 @@
    "url": "https://www.goodnewsnetwork.org/events061224/",
    "data": "2026-12-24T08:00:00+00:00",
    "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "4149bedbf948",
-   "tytul": "Tajlandia zwiększa dopłaty do paneli słonecznych na dachach domów",
-   "lead": "Tajlandia podniosła dopłatę do instalacji paneli słonecznych na dachach domów do 75 000 batów (ok. 2170 dolarów), czyli o 50 procent w porównaniu z pierwotnym dofinansowaniem. Program obejmuje też systemy o mocy zaledwie 3 kilowatów. Dla wielu rodzin może to oznaczać, że mała instalacja będzie mogła być zainstalowana bez ponoszenia kosztów.",
-   "kategoria": "sky",
-   "kraj": "TH",
-   "zrodlo": "The Optimist Daily",
-   "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
-   "data": "2026-12-24T00:00:05+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "03c54959010a",
-   "tytul": "Teleskop Webba prawdopodobnie zaobserwował jedne z najstarszych gwiazd we Wszechświecie",
-   "lead": "Teleskop Jamesa Webba prawdopodobnie zbadał jedne z najstarszych gwiazd we Wszechświecie, tzw. gwiazdy III populacji, zbudowane głównie z wodoru i helu. Obserwacje dotyczyły galaktyki Hebe, która istniała, gdy Wszechświat miał zaledwie 440 mln lat. Wyniki sugerują, że jej gwiazdy mogły być bardzo masywne, a w dwóch zidentyfikowanych gromadach co najmniej połowa gwiazd należy do tej populacji. Odkrycie przemawia za teorią, że pierwsze gwiazdy powstawały w gromadach.",
-   "kategoria": "sci",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116558%2Cteleskop-jamesa-webba-pokazal-najstarsze-gwiazdy.html",
-   "data": "2026-12-24T00:00:00+00:00",
-   "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
   }
