@@ -1,5 +1,5 @@
 {
- "czas": "2026-12-31T21:53:37.141252+00:00",
+ "czas": "2027-01-01T02:47:05.651620+00:00",
  "zrodla": {
   "https://www.polsatnews.pl/rss/polska.xml": 50,
   "https://www.polsatnews.pl/rss/swiat.xml": 50,
@@ -10,7 +10,7 @@
   "https://wydarzenia.interia.pl/feed": 50,
   "https://radio.lublin.pl/feed/": "10 wpisów, po filtrze 4",
   "https://radiogdansk.pl/feed": "10 wpisów, po filtrze 2",
-  "https://www.radiokielce.pl/feed": "10 wpisów, po filtrze 2",
+  "https://www.radiokielce.pl/feed": "10 wpisów, po filtrze 1",
   "https://www.radio.rzeszow.pl/feed": "10 wpisów, po filtrze 2",
   "https://www.radio.bialystok.pl/rss": "15 wpisów, po filtrze 3",
   "https://radioolsztyn.pl/rss": "100 wpisów, po filtrze 29",
@@ -24,13 +24,13 @@
   "https://www.theguardian.com/world/series/the-upside/rss": 20
  },
  "zajawki": {
-  "probowano": 2,
+  "probowano": 0,
   "z_artykulu": 0,
-  "z_rss": 2,
+  "z_rss": 0,
   "bez_tekstu": 0,
-  "gotowe": 2
+  "gotowe": 0
  },
  "bledy": [],
- "dobrych_nowych": 2,
- "razem": 92
+ "dobrych_nowych": 0,
+ "razem": 91
 }

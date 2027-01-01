@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-31T21:53:37.141252+00:00",
+ "aktualizacja": "2027-01-01T02:47:05.651620+00:00",
  "wiesci": [
   {
    "id": "df34e7341832",
@@ -1180,19 +1180,6 @@
    "zrodlo": "Radio Białystok",
    "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/268058",
    "data": "2026-12-25T08:49:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "835c43bc608e",
-   "tytul": "NASA pokazała ostatnie zdjęcia z misji Mars Odyssey",
-   "lead": "Sonda 2001 Mars Odyssey zakończyła misję po ćwierć wieku pracy na orbicie Marsa. Oficjalnie zakończono ją 7 grudnia 2026 roku, gdy skończyło się paliwo. Wcześniej sonda utraciła jedno z kół reakcyjnych, a w grudniu nagle spadło ciśnienie w zbiorniku. NASA opublikowała ostatnie zdjęcia, m.in. krater Gale i górę Mount Sharp, czyli teren, na którym pracuje łazik Curiosity, oraz pasma wydm wykryte kamerą termowizyjną. W trakcie misji sonda wykonała 1,5 miliona zdjęć i przez pewien czas pełniła rolę przekaźnika dla sześciu innych misji.",
-   "kategoria": "sky",
-   "kraj": "US",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://scienceinpoland.pl/aktualnosci/news%2C116598%2Cnasa-pokazala-ostatnie-zdjecia-z-misji-mars-odyssey.html",
-   "data": "2026-12-25T00:00:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
