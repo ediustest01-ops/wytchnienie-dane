@@ -1,6 +1,32 @@
 {
- "aktualizacja": "2027-01-01T02:47:05.651620+00:00",
+ "aktualizacja": "2027-01-01T11:14:21.860116+00:00",
  "wiesci": [
+  {
+   "id": "2c11a69858fa",
+   "tytul": "W łódzkim ZOO na wybiegu orientarium pojawiły się kolejne młode zwierzęta",
+   "lead": "W łódzkim ZOO na wybiegu w Orientarium przybyło kolejnych kilka młodych lutung, małp z Azji Południowo-Wschodniej, które żywią się liśćmi. Pierwsze przyszły na świat na początku roku, a kolejne kilka tygodni temu. Jak mówi edukator Piotr Tomasik, najmłodsze wciąż trzymają się mam, a w czasie zimy powoli nabierają samodzielności. Ogród podkreśla, że to wyjątkowy rok pod względem narodzin: pojawił się tu pierwszy w Polsce urodzony orangutan sumatrzański, a po ponad 20 latach przyszły na świat lwy azjatyckie.",
+   "kategoria": "nature",
+   "kraj": "PL",
+   "zrodlo": "Radio Łódź",
+   "url": "https://radiolodz.pl/wyjatkowe-narodziny-w-lodzkim-zoo,700057/",
+   "data": "2027-01-01T08:32:55+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "76d35a46d6bc",
+   "tytul": "Kapitan Jakub Ziemkiewicz otrzymał nagrodę Rejs Roku Srebrny Sekstant",
+   "lead": "Kapitan Jakub Ziemkiewicz otrzymał nagrodę Rejs Roku – Srebrny Sekstant, uznawany za najważniejsze polskie trofeum żeglarskie. Doceniono jego start w pierwszej edycji McIntyre Mini Globe Race, samotnych regatach dookoła świata na jachtach klasy Globe 5.80, w których na samodzielnie zbudowanej jednostce zajął szóste miejsce spośród piętnastu startujących. Wśród wyróżnionych są także m.in. Dar Młodzieży oraz kapitan Bartosz Redlewski. Wręczenie nagród odbędzie się w pierwszy piątek marca.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Gdańsk",
+   "url": "https://radiogdansk.pl/wiadomosci/trojmiasto/2027/01/01/najwazniejsza-nagroda-polskiego-zeglarstwa-przyznana/",
+   "data": "2027-01-01T06:54:10+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "df34e7341832",
    "tytul": "Prywatni właściciele ziemi w RPA dobrowolnie przekazują swoje posiadłości pod ochronę przyrody",
@@ -1168,19 +1194,6 @@
    "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
    "data": "2026-12-25T13:00:43+00:00",
    "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "bd6a6a1aa68f",
-   "tytul": "Leśnicy wspominają tradycję dzielenia się wigilijnym jedzeniem ze zwierzętami",
-   "lead": "Leśnicy z Nadleśnictwa Łomża przypominają dawną tradycję wspólnego wigilijnego stołu dla ludzi i zwierząt. Jak mówi nadleśniczy Dariusz Godlewski, kiedyś karmę, na przykład marchew i warzywa, wykładano pod świerkami, a na choinkach wieszano smakołyki dla ptaków. Dziś zwierzęta dokarmia się częściej i regularnie, nie tylko w święta, a leśnicy kupują gotowe produkty, na przykład kulki czy pyzy ptasie. Wielu leśników przekazywało też z pokolenia na pokolenie przepisy na potrawy oparte na darach lasu.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Białystok",
-   "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/268058",
-   "data": "2026-12-25T08:49:00+00:00",
-   "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
   }
