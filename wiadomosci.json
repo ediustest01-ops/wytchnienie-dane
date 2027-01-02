@@ -1,6 +1,19 @@
 {
- "aktualizacja": "2027-01-01T18:54:29.817205+00:00",
+ "aktualizacja": "2027-01-02T00:45:57.978199+00:00",
  "wiesci": [
+  {
+   "id": "3f4bc144dc62",
+   "tytul": "Dzikie koty europejskie po raz pierwszy od ponad wieku wyhodowały młode w Anglii",
+   "lead": "Dzikie koty europejskie po raz pierwszy od ponad stu lat wychowały potomstwo na angielskiej wsi. Młode zarejestrowały fotopułapki w Somerset, w Lesie Selwood. Populacja, do której rok temu wypuszczono 36 zwierząt do lokalnych lasów, wygląda na dobrze rozwijającą się i rozprzestrzeniającą się naturalnie.",
+   "kategoria": "nature",
+   "kraj": "GB",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+   "data": "2027-01-01T19:30:23+00:00",
+   "przetlumaczone": true,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "a9de3b6cedda",
    "tytul": "Evanescence zebrał ponad 500 tys. dolarów na cele charytatywne podczas trasy w 2026 roku",
@@ -1129,84 +1142,6 @@
    "url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/polski-alpinista-utknal-na-grani-lwa-akcja-sluzb-w-ekstremalnych-warunkach/",
    "data": "2026-12-26T05:15:00+00:00",
    "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "7418036d5554",
-   "tytul": "Trzy lata po terapii genowej wzrok pacjentów nadal jest około 100 razy lepszy",
-   "lead": "Badanie opublikowane w „JAMA Ophthalmology” pokazuje, że u większości osób z wrodzoną ślepotą Lebera typu 1, które otrzymały wyższą dawkę terapii genowej ATSN-101, poprawa wzroku utrzymuje się od trzech lat. Naukowcy z University of Pennsylvania przeanalizowali dane 15 uczestników badania i nie stwierdzili poważnych skutków ubocznych. Osoby, które wcześniej widziały tylko w świetle dziennym, mogą teraz funkcjonować przy słabszym oświetleniu. Wkrótce ma ruszyć badanie fazy 3 z udziałem 30 uczestników.",
-   "kategoria": "med",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://scienceinpoland.pl/aktualnosci/news%2C116544%2Ctrzy-lata-po-terapii-genowej-wzrok-nadal-100-razy-lepszy.html",
-   "data": "2026-12-26T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "b8c8d1aa084c",
-   "tytul": "Portugalia przeznaczy ponad 2 mln euro na ochronę łąk trawy morskiej",
-   "lead": "Rząd Portugalii wyda do końca października 2027 roku ponad 2 mln euro na ochronę i odbudowę ekosystemów z łąkami trawy morskiej. Środki trafią do 11 projektów w kilku regionach, na wybrzeżu Atlantyku, w estuariach i lagunach. Prace prowadzą uniwersytety, ośrodki badawcze i organizacje ochrony przyrody, a obejmują sadzenie roślin, tworzenie szkółek, monitoring siedlisk oraz badania nad magazynowaniem niebieskiego węgla. Działania mają też chronić zwierzęta żyjące w tych łąkach.",
-   "kategoria": "nature",
-   "kraj": "PT",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://scienceinpoland.pl/aktualnosci/news%2C116597%2Cportugalia-rzad-wyda-ponad-2-mln-euro-na-ochrone-lak-trawy-morskiej.html",
-   "data": "2026-12-26T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "4fb7bee88bf9",
-   "tytul": "Lasy chronią przed zmianami klimatu bardziej, niż zakładano",
-   "lead": "Analiza słojów drzew z całego świata pokazuje, że lasy reagują na rosnące stężenie dwutlenku węgla silniej, niż zakładały dotychczasowe modele klimatyczne. Badacze z Oregon State University objęli obserwacjami 144 gatunki drzew rosnących na blisko pięciuset stanowiskach. Okazało się, że w latach 1901–2014 intensywność fotosyntezy na poziomie liści wzrosła o około 25 proc. To ona w największym stopniu odpowiada za wzrost efektywności wykorzystania wody przez drzewa, a nie ograniczanie jej utraty. Autorzy sugerują, że drzewa mogą dzięki temu rosnąć szybciej, co warto uwzględnić w prognozach obiegu węgla i wody.",
-   "kategoria": "sky",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://scienceinpoland.pl/aktualnosci/news%2C116559%2Clasy-chronia-bardziej-przed-zmianami-klimatu-niz-zakladano.html",
-   "data": "2026-12-26T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "bd3363a16aee",
-   "tytul": "W Armenii odkryto piece chlebowe sprzed 2,7 tys. lat. Mogą to być pozostałości starożytnej piekarni",
-   "lead": "Armeńsko-polska ekspedycja archeologiczna odkryła w Argisztihinili, starożytnym mieście założonym przez króla Argiszti I, trzy cylindryczne piece wbudowane w glinianą ławę. Przypominają one tradycyjne tondiry, w których do dziś piecze się lawasz. Wewnątrz znaleziono zwęglone ziarna pszenicy, jęczmienia, prosa i soczewicy, co wskazuje, że piece służyły także do gotowania kasz. Obecność moździerzy, kamieni żarnowych i dużych naczyń zapasowych sugeruje, że piekarnia zaopatrywała większą grupę ludzi, na przykład mieszkańców miasta lub garnizon w cytadeli.",
-   "kategoria": "sci",
-   "kraj": "AM",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://scienceinpoland.pl/aktualnosci/news%2C116591%2Carmenia-odkryto-piece-chlebowe-sprzed-27-tys-lat-mozliwe-pozostalosci",
-   "data": "2026-12-26T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "dcbe9a23fd5b",
-   "tytul": "Eksperymentalna terapia schizofrenii oparta na mRNA",
-   "lead": "Naukowcy z Mount Sinai School of Medicine opracowali eksperymentalną terapię mRNA dla pacjentów z rzadką mutacją w genie GRIA3, który w badanej rodzinie wiązał się z chorobami psychicznymi. Mutację wykryto w biobanku, a jej korekta w hodowanych komórkach mózgowych zwiększyła aktywność tego genu. Na myszach terapia dotarła do mózgu i poprawiła zachowania związane z objawami psychotycznymi. Badacze podkreślają, że leczenie nie było jeszcze testowane na ludziach, a kolejnym etapem będą badania bezpieczeństwa i pierwsza ocena u pacjentów.",
-   "kategoria": "med",
-   "kraj": "ŚW",
-   "zrodlo": "Nauka w Polsce",
-   "url": "https://scienceinpoland.pap.pl/aktualnosci/news%2C116592%2Ceksperymentalne-leczenie-schizofrenii-mrna.html",
-   "data": "2026-12-26T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": true,
-   "rozszerzony": true
-  },
-  {
-   "id": "3d6745fc3931",
-   "tytul": "Entuzjaści motoryzacji przerobili ambulans na sanie i rozwozili prezenty dla potrzebujących rodzin",
-   "lead": "Firma technologiczna kupiła wysłużony ambulans Ford F-350 z 1990 roku. Miłośnicy motoryzacji przebudowali go na sanie świętego Mikołaja, a następnie wykorzystali do zbierania i dostarczania świątecznych prezentów dla rodzin znajdujących się w trudnej sytuacji. Akcja była częścią inicjatywy społecznej przed Bożym Narodzeniem. Całość została nagrana i opublikowana.",
-   "kategoria": "people",
-   "kraj": "US",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
-   "data": "2026-12-25T19:00:31+00:00",
-   "przetlumaczone": true,
    "wstepne": false,
    "rozszerzony": true
   }
