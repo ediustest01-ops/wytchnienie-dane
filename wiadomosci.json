@@ -1,6 +1,19 @@
 {
- "aktualizacja": "2027-01-02T00:45:57.978199+00:00",
+ "aktualizacja": "2027-01-02T07:47:25.065242+00:00",
  "wiesci": [
+  {
+   "id": "040d2e53b574",
+   "tytul": "Lubelszczyzna ma trzy nowe rezerwaty przyrody",
+   "lead": "W województwie lubelskim powstały trzy nowe rezerwaty przyrody: Długie Bagno, Bagno Smuga i Malcowe Bagno. O ich ochronę zabiegało Lubelskie Towarzystwo Ornitologiczne. Rozporządzenie o utworzeniu rezerwatów podpisał pod koniec grudnia Regionalny Dyrektor Ochrony Środowiska w Lublinie. Rezerwat Długie Bagno obejmuje 284 hektary.",
+   "kategoria": "nature",
+   "kraj": "PL",
+   "zrodlo": "Radio Lublin",
+   "url": "https://radio.lublin.pl/2027/01/lubelszczyzna-zyskala-trzy-nowe-rezerwaty-przyrody/",
+   "data": "2027-01-02T06:23:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
   {
    "id": "3f4bc144dc62",
    "tytul": "Dzikie koty europejskie po raz pierwszy od ponad wieku wyhodowały młode w Anglii",
@@ -1115,32 +1128,6 @@
    "zrodlo": "Interia",
    "url": "https://wydarzenia.interia.pl/zagranica/news-wspolna-akcja-polskich-i-slowackich-ratownikow-ruszyli-na-po,nId,23592854",
    "data": "2026-12-26T08:36:45+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "e7c562c96a39",
-   "tytul": "Piłkarze z Białegostoku wspierają Fundację Naszpikowani. Dochód z kalendarza trafi na pomoc chorym",
-   "lead": "Rafał Grzyb i Taras Romanczuk, od lat ambasadorzy Fundacji Naszpikowani, znaleźli się na kalendarzu-cegiełce wydanym przez fundację. Organizacja wspiera chorych na nowotwory oraz osoby w spektrum autyzmu, a dochód ze sprzedaży kalendarza przeznaczy na ich pomoc. Przygotowano tysiąc egzemplarzy w formacie A1, a na zdjęciach są ambasadorzy z ponad dziesięciu lat działalności. Kalendarz można kupić w siedzibie fundacji w Białymstoku, przy ul. św. Rocha 11/1, lok. 302.",
-   "kategoria": "people",
-   "kraj": "PL",
-   "zrodlo": "Radio Białystok",
-   "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/268069",
-   "data": "2026-12-26T06:41:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "455c1fa69354",
-   "tytul": "Polski alpinista uratowany na Matterhornie. Ratownicy działali przy wietrze do 160 km/h",
-   "lead": "Polski alpinista utknął na Grani Lwa na Matterhornie, na wysokości około 3700 metrów, i poprosił o pomoc w świąteczną noc. Silny wiatr, sięgający 160 km/h, uniemożliwił dotarcie do niego zarówno pieszo, jak i śmigłowcem, a dwie próby lotnicze w piątek rano zakończyły się niepowodzeniem. Ostatecznie czterech ratowników dostarczonych śmigłowcem w pobliże przełęczy dotarło do wspinacza drogą lądową, a następnie przetransportowano go do szpitala w Aoście.",
-   "kategoria": "rescue",
-   "kraj": "PL",
-   "zrodlo": "Polsat News",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/polski-alpinista-utknal-na-grani-lwa-akcja-sluzb-w-ekstremalnych-warunkach/",
-   "data": "2026-12-26T05:15:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
