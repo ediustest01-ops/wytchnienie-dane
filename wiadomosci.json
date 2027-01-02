@@ -1,6 +1,32 @@
 {
- "aktualizacja": "2027-01-02T15:23:52.173588+00:00",
+ "aktualizacja": "2027-01-02T20:47:30.626745+00:00",
  "wiesci": [
+  {
+   "id": "31a10f24fe8b",
+   "tytul": "Pożar domu w Widełce: rodzina z dwiema córkami straciła dach nad głową",
+   "lead": "Pożar wybuchł w nocy z 26 na 27 grudnia i odebrał dach nad głową małżeństwu Marcina i Małgorzaty oraz ich dwóm córkom, w wieku 10 i 11 lat. Jak przekazują organizatorzy zbiórki, rodzina niedawno zainwestowała wszystkie oszczędności w remont budynku, a w pożarze straciła cały dotychczasowy dorobek. Na odbudowę domu w Widełce trwa obecnie zbiórka pieniędzy.",
+   "kategoria": "people",
+   "kraj": "PL",
+   "zrodlo": "Radio Rzeszów",
+   "url": "https://radio.rzeszow.pl/387323/stracili-dom-w-pozarze-ponad-160-tys-zl-zebrano-dla-rodziny-z-widelki/",
+   "data": "2027-01-02T17:00:01+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "386bdc59d9ab",
+   "tytul": "Terapia wziewna silniej hamowała wzrost czerniaka u myszy niż inne metody leczenia",
+   "lead": "Naukowcy z Columbia University opracowali terapię wziewną, która dostarcza dwa białka lecznicze bezpośrednio do płuc, by zwalczać zaawansowanego czerniaka. W badaniach na myszach metoda wyraźnie ograniczała wzrost guzów w porównaniu z innymi sposobami leczenia. Badacze wskazują również na mechanizm związany z tzw. punktami kontrolnymi układu odpornościowego. To wczesny etap prac, prowadzony na zwierzętach.",
+   "kategoria": "med",
+   "kraj": "US",
+   "zrodlo": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/inhalable-therapy-aims-for-1-2-punch-against-deadliest-form-of-skin-cancer/",
+   "data": "2027-01-02T16:59:43+00:00",
+   "przetlumaczone": true,
+   "wstepne": true,
+   "rozszerzony": true
+  },
   {
    "id": "3230576e7a1c",
    "tytul": "Fundacja Leny Grochowskiej chce nadać nowe funkcje zabytkowemu dworowi w Krzesku-Majątku",
@@ -15,14 +41,27 @@
    "rozszerzony": true
   },
   {
-   "id": "b5da824fdaaf",
-   "tytul": "Ratownicy GOPR sprowadzają z Bieszczadów pięcioro wychłodzonych turystów",
-   "lead": "Ratownicy Sanockiej Grupy GOPR prowadzą akcję w rejonie Szerokiego Wierchu w Bieszczadach, gdzie pomocy potrzebuje wychłodzona grupa turystów. Trzy osoby zostały już przetransportowane do Wołosatego. Ratownicy wciąż sprowadzają dwoje nastolatków, transportując ich na saniach, a warunki atmosferyczne są trudne. Informacje przekazał Polskiemu Radiu Rzeszów Krzysztof Szczurek z Sanockiej Grupy GOPR.",
+   "id": "2b3a2673e2f1",
+   "tytul": "Bieszczady: pięć wychłodzonych osób ewakuowanych przez GOPR, jedna trafiła do szpitala",
+   "lead": "Turyści zawiadomili ratowników GOPR o pięciu wychłodzonych osobach, z których cztery były niepełnoletnie. Pierwsi ratownicy stwierdzili u dwóch z nich hipotermię trzeciego i drugiego stopnia, a poszkodowanych ewakuowano w trudnych warunkach do Wołosatego. Najcięższy przypadek przetransportowano śmigłowcem do szpitala. Ratownikom pomagali funkcjonariusze straży granicznej, a przypadkowi turyści ogrzewali dzieci do czasu przybycia pomocy.",
    "kategoria": "rescue",
    "kraj": "PL",
-   "zrodlo": "Radio Rzeszów",
-   "url": "https://radio.rzeszow.pl/387347/akcja-ratunkowa-w-bieszczadach-piecioro-wychlodzonych-turystow-w-tym-czworo-nieletnich/",
-   "data": "2027-01-02T15:04:10+00:00",
+   "zrodlo": "RMF24",
+   "url": "https://www.rmf24.pl/regiony/rzeszow/news-akcja-gopr-w-bieszczadach-turysci-ewakuowani-z-rejonu-tarnic,nIdn,1032505",
+   "data": "2027-01-02T16:07:00+00:00",
+   "przetlumaczone": false,
+   "wstepne": false,
+   "rozszerzony": true
+  },
+  {
+   "id": "431e4fc0e05e",
+   "tytul": "W Gdańsku rusza ogólnopolska Akcja Karmnik, zimowe obrączkowanie ptaków",
+   "lead": "Centrum Informacji i Edukacji Ekologicznej w Gdańsku zaprasza w niedzielę w godzinach 7:30–11:30 na obrączkowanie ptaków przy ul. Polanki 51. Uczestnicy poznają technikę odłowu, pracę obrączkarza i sposoby rozpoznawania gatunków odwiedzających karmnik. Akcja odbywa się co dwa tygodnie w kilkunastu miejscach w Polsce, a do połowy marca zaplanowano jeszcze pięć takich terminów. Finansuje ją Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Gdańsku.",
+   "kategoria": "nature",
+   "kraj": "PL",
+   "zrodlo": "Radio Gdańsk",
+   "url": "https://radiogdansk.pl/wiadomosci/trojmiasto/2027/01/02/w-gdansku-rozpoczyna-sie-akcja-karmnik/",
+   "data": "2027-01-02T15:45:39+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
@@ -1206,32 +1245,6 @@
    "zrodlo": "Nauka w Polsce",
    "url": "https://scienceinpoland.pap.pl/aktualnosci/news%2C116546%2Cvr-i-techniki-relaksacyjne-pomagaja-dzieciom-w-przechodzeniu-zabiegow.html",
    "data": "2026-12-27T00:00:00+00:00",
-   "przetlumaczone": false,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "29ee222b8b8b",
-   "tytul": "Uniwersytet w Wisconsin rozszerza bezpłatne studia dla rodzin zarabiających do 100 tys. dolarów rocznie",
-   "lead": "Uniwersytet w Wisconsin poszerza swój program wsparcia finansowego, który obejmie każdego studenta z rodziny o rocznym dochodzie do 100 tys. dolarów. Program, nazwany Bucky's Tuition Promise od maskotki uczelni, borsuka, od 2018 roku pokrył czesne i opłaty dla 8462 studentów z Wisconsin. Według zapowiedzi zakres wsparcia ma zostać jeszcze rozszerzony, choć podany fragment informacji urywa się, zanim podaje szczegóły.",
-   "kategoria": "people",
-   "kraj": "US",
-   "zrodlo": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
-   "data": "2026-12-26T20:10:48+00:00",
-   "przetlumaczone": true,
-   "wstepne": false,
-   "rozszerzony": true
-  },
-  {
-   "id": "f5b483cbd90e",
-   "tytul": "Strażacy wydobyli kota, który utknął w 20-metrowej studni w Giełczewie Kolonii",
-   "lead": "W Wigilię rano strażacy z OSP Dragany w powiecie lubelskim zostali wezwani do Giełczewa Kolonii, gdzie kot utknął w studni o głębokości około 20 metrów i nie mógł wydostać się sam. Na pomoc przyjechali także ratownicy z Bychawy i Lublina. Zwierzę zostało wydobyte.",
-   "kategoria": "rescue",
-   "kraj": "PL",
-   "zrodlo": "Radio Lublin",
-   "url": "https://radio.lublin.pl/2026/12/nietypowa-interwencja-strazakow-kot-utknal-w-20-metrowej-studni/",
-   "data": "2026-12-26T15:47:00+00:00",
    "przetlumaczone": false,
    "wstepne": false,
    "rozszerzony": true
